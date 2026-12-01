@@ -1678,7 +1678,7 @@ cohort,ticker,type,sector,vol_ok,entry,r20,spy20,etf20,r40,spy40,etf40,r60,spy60
 2026-10-26,PRGO,value_trap,Healthcare,1,15.8200,0.126,-5.629,0.078,,,,,,,3.388,
 2026-10-26,PGEN,turnaround,Healthcare,1,6.0400,,,,,,,,,,,
 2026-10-26,HRMY,positive,Healthcare,1,36.8300,-7.548,-5.629,0.078,,,,,,,16.091,up
-2026-10-26,NEO,positive,Healthcare,1,16.6900,,,,,,,,,,2.333,
+2026-10-26,NEO,positive,Healthcare,1,16.6900,-8.928,-5.629,0.078,,,,,,,2.333,
 2026-10-26,TRLV,mixed,Healthcare,1,10.8200,,,,,,,,,,-957.779,down
 2026-10-26,INSP,turnaround,Healthcare,1,71.0100,,,,,,,,,,39.500,up
 2026-10-26,ZYME,turnaround,Healthcare,1,28.3700,-1.198,-5.629,0.078,,,,,,,-9.967,down
@@ -6292,3 +6292,1042 @@ cohort,ticker,type,sector,vol_ok,entry,r20,spy20,etf20,r40,spy40,etf40,r60,spy60
 2026-11-23,HTO,negative,Utilities,0,57.5900,,,,,,,,,,6.560,up
 2026-11-23,RNW,na,Utilities,0,6.9200,,,,,,,,,,4.369,up
 2026-11-23,CTRI,positive,Utilities,1,22.1100,,,,,,,,,,20.436,up
+2026-11-30,BHP,mixed,Basic Materials,1,73.2300,,,,,,,,,,11.774,up
+2026-11-30,RIO,value_trap,Basic Materials,0,77.2900,,,,,,,,,,-4.483,
+2026-11-30,SCCO,post_growth,Basic Materials,1,145.7500,,,,,,,,,,5.304,up
+2026-11-30,FCX,positive,Basic Materials,1,50.7100,,,,,,,,,,4.693,up
+2026-11-30,NUE,mixed,Basic Materials,1,258.8700,,,,,,,,,,6.635,up
+2026-11-30,MT,turnaround,Basic Materials,1,60.3400,,,,,,,,,,-26.675,down
+2026-11-30,VALE,na,Basic Materials,1,10.3300,,,,,,,,,,-13.722,down
+2026-11-30,MLM,turnaround,Basic Materials,0,544.1000,,,,,,,,,,-19.374,down
+2026-11-30,GFI,boring,Basic Materials,1,35.6000,,,,,,,,,,-15.499,down
+2026-11-30,STLD,positive,Basic Materials,1,219.4600,,,,,,,,,,3.854,up
+2026-11-30,TECK,na,Basic Materials,1,54.7200,,,,,,,,,,14.428,up
+2026-11-30,DOW,turnaround,Basic Materials,0,29.9100,,,,,,,,,,3.482,up
+2026-11-30,RS,post_growth,Basic Materials,0,421.3800,,,,,,,,,,17.059,up
+2026-11-30,IFF,turnaround,Basic Materials,0,84.6600,,,,,,,,,,-0.099,
+2026-11-30,DD,boring,Basic Materials,0,154.5800,,,,,,,,,,3.643,up
+2026-11-30,CF,post_growth,Basic Materials,1,118.6700,,,,,,,,,,-1.867,
+2026-11-30,JHX,boring,Basic Materials,1,28.6700,,,,,,,,,,1.952,up
+2026-11-30,PKX,na,Basic Materials,1,48.7600,,,,,,,,,,8.473,up
+2026-11-30,PAAS,mixed,Basic Materials,1,34.9500,,,,,,,,,,-13.579,down
+2026-11-30,SQM,post_growth,Basic Materials,1,47.8900,,,,,,,,,,-5.562,
+2026-11-30,CDE,mixed,Basic Materials,1,12.8300,,,,,,,,,,-30.483,down
+2026-11-30,SUZ,na,Basic Materials,0,9.5100,,,,,,,,,,21.832,up
+2026-11-30,EQX,mixed,Basic Materials,1,9.6400,,,,,,,,,,-16.592,down
+2026-11-30,ALB,turnaround,Basic Materials,1,82.4500,,,,,,,,,,-9.846,
+2026-11-30,AA,post_growth,Basic Materials,1,36.4700,,,,,,,,,,4.678,up
+2026-11-30,GGB,na,Basic Materials,1,4.7600,,,,,,,,,,3.555,up
+2026-11-30,HMY,na,Basic Materials,1,14.0100,,,,,,,,,,-19.577,down
+2026-11-30,HBM,positive,Basic Materials,1,18.9200,,,,,,,,,,-6.204,
+2026-11-30,HL,positive,Basic Materials,1,12.2800,,,,,,,,,,-10.458,down
+2026-11-30,WLK,turnaround,Basic Materials,1,63.0600,,,,,,,,,,-50.794,down
+2026-11-30,SSD,mixed,Basic Materials,0,197.2300,,,,,,,,,,2.272,up
+2026-11-30,ESI,boring,Basic Materials,1,32.2000,,,,,,,,,,1.851,up
+2026-11-30,EGO,mixed,Basic Materials,1,29.8200,,,,,,,,,,-24.244,down
+2026-11-30,SSL,na,Basic Materials,1,11.8500,,,,,,,,,,103.618,up
+2026-11-30,MOS,mixed,Basic Materials,1,21.0300,,,,,,,,,,-157.942,down
+2026-11-30,BTG,mixed,Basic Materials,1,4.7400,,,,,,,,,,6.974,up
+2026-11-30,AG,mixed,Basic Materials,1,12.2100,,,,,,,,,,-11.539,down
+2026-11-30,SBSW,na,Basic Materials,1,8.2300,,,,,,,,,,-18.610,down
+2026-11-30,AUGO,positive,Basic Materials,1,67.6200,,,,,,,,,,25.242,up
+2026-11-30,EXP,mixed,Basic Materials,0,185.3300,,,,,,,,,,-11.746,down
+2026-11-30,BVN,value_trap,Basic Materials,1,21.5300,,,,,,,,,,1.856,up
+2026-11-30,CTVA,value_trap,Basic Materials,1,8.1200,,,,,,,,,,,
+2026-11-30,CE,post_growth,Basic Materials,1,47.4500,,,,,,,,,,3.254,up
+2026-11-30,MEOH,na,Basic Materials,1,63.6100,,,,,,,,,,31.104,up
+2026-11-30,SSRM,post_growth,Basic Materials,1,24.5100,,,,,,,,,,-11.312,down
+2026-11-30,HCC,na,Basic Materials,1,85.7400,,,,,,,,,,-11.441,down
+2026-11-30,AVNT,boring,Basic Materials,1,45.6500,,,,,,,,,,2.535,up
+2026-11-30,MTRN,mixed,Basic Materials,1,197.4100,,,,,,,,,,2.129,up
+2026-11-30,HWKN,mixed,Basic Materials,1,157.2000,,,,,,,,,,-10.428,down
+2026-11-30,KNF,turnaround,Basic Materials,1,53.6500,,,,,,,,,,-24.518,down
+2026-11-30,KWR,boring,Basic Materials,0,154.4700,,,,,,,,,,2.261,up
+2026-11-30,TGLS,turnaround,Basic Materials,1,56.1300,,,,,,,,,,-4.186,
+2026-11-30,FSM,positive,Basic Materials,1,8.3400,,,,,,,,,,-25.011,down
+2026-11-30,BCC,turnaround,Basic Materials,1,66.3000,,,,,,,,,,-18.611,down
+2026-11-30,TGB,na,Basic Materials,1,6.2200,,,,,,,,,,-16.826,down
+2026-11-30,ALM,na,Basic Materials,1,7.4400,,,,,,,,,,-34.091,down
+2026-11-30,TTAM,turnaround,Basic Materials,1,11.2200,,,,,,,,,,-17.647,down
+2026-11-30,EXK,turnaround,Basic Materials,1,6.8000,,,,,,,,,,-25.691,down
+2026-11-30,GOOG,mixed,Communication Services,1,291.7800,,,,,,,,,,10.079,up
+2026-11-30,META,boring,Communication Services,1,633.4700,,,,,,,,,,-7.532,down
+2026-11-30,APP,positive,Communication Services,1,408.9000,,,,,,,,,,3.577,
+2026-11-30,CMCSA,value_trap,Communication Services,0,25.6000,,,,,,,,,,-0.311,
+2026-11-30,TTWO,na,Communication Services,1,237.6100,,,,,,,,,,35.993,up
+2026-11-30,CHT,na,Communication Services,0,50.4100,,,,,,,,,,-6.550,down
+2026-11-30,FOXA,mixed,Communication Services,1,66.8300,,,,,,,,,,-18.588,down
+2026-11-30,SKYD,negative,Communication Services,1,6.5400,,,,,,,,,,-39.441,down
+2026-11-30,VOD,na,Communication Services,0,13.5800,,,,,,,,,,-197.736,down
+2026-11-30,FWONK,turnaround,Communication Services,0,107.7500,,,,,,,,,,0.352,
+2026-11-30,ECHO,turnaround,Communication Services,1,91.9100,,,,,,,,,,-3.891,
+2026-11-30,BIDU,na,Communication Services,1,64.5400,,,,,,,,,,-17.489,down
+2026-11-30,VIV,na,Communication Services,1,12.6500,,,,,,,,,,8.817,up
+2026-11-30,CHTR,turnaround,Communication Services,1,150.2300,,,,,,,,,,-54.154,down
+2026-11-30,WMG,mixed,Communication Services,0,32.4700,,,,,,,,,,7.220,up
+2026-11-30,TU,na,Communication Services,1,10.5600,,,,,,,,,,-21.805,down
+2026-11-30,TKO,positive,Communication Services,0,197.6400,,,,,,,,,,8.397,up
+2026-11-30,GSAT,turnaround,Communication Services,0,86.7300,,,,,,,,,,0.000,
+2026-11-30,TLK,na,Communication Services,1,11.3200,,,,,,,,,,-6.595,down
+2026-11-30,PSO,na,Communication Services,0,16.7800,,,,,,,,,,-8.688,down
+2026-11-30,TIMB,na,Communication Services,1,20.1100,,,,,,,,,,-8.587,down
+2026-11-30,KT,na,Communication Services,0,16.5200,,,,,,,,,,-6.717,down
+2026-11-30,TTD,negative,Communication Services,1,14.6000,,,,,,,,,,14.863,up
+2026-11-30,ZG,na,Communication Services,1,29.5400,,,,,,,,,,-15.806,down
+2026-11-30,Z,mixed,Communication Services,1,29.2900,,,,,,,,,,-18.624,down
+2026-11-30,NXST,post_growth,Communication Services,1,213.6400,,,,,,,,,,5.439,
+2026-11-30,VEON,mixed,Communication Services,1,81.4400,,,,,,,,,,10.395,up
+2026-11-30,IRDM,post_growth,Communication Services,0,44.9700,,,,,,,,,,37.963,up
+2026-11-30,TEO,na,Communication Services,1,10.6300,,,,,,,,,,10.748,up
+2026-11-30,CNK,post_growth,Communication Services,0,38.6200,,,,,,,,,,17.551,up
+2026-11-30,LION,turnaround,Communication Services,1,14.3900,,,,,,,,,,28.908,up
+2026-11-30,LFTO,mixed,Communication Services,1,24.7900,,,,,,,,,,45.219,up
+2026-11-30,MGNI,boring,Communication Services,1,27.6600,,,,,,,,,,5.882,up
+2026-11-30,MSGE,post_growth,Communication Services,0,82.1400,,,,,,,,,,6.337,up
+2026-11-30,TKC,na,Communication Services,0,4.4500,,,,,,,,,,-41.345,down
+2026-11-30,JOYY,turnaround,Communication Services,0,77.2400,,,,,,,,,,-6.136,down
+2026-11-30,MANU,na,Communication Services,1,21.2100,,,,,,,,,,-90.909,down
+2026-11-30,TDS,na,Communication Services,1,31.8900,,,,,,,,,,8.486,up
+2026-11-30,PPLI,mixed,Communication Services,1,44.2100,,,,,,,,,,-140.758,down
+2026-11-30,KYIV,na,Communication Services,1,11.8800,,,,,,,,,,8.145,up
+2026-11-30,IMAX,post_growth,Communication Services,0,47.1700,,,,,,,,,,86.632,up
+2026-11-30,AD,post_growth,Communication Services,0,28.4500,,,,,,,,,,,
+2026-11-30,TV,na,Communication Services,1,2.1000,,,,,,,,,,16.894,up
+2026-11-30,AMZN,post_growth,Consumer Cyclical,1,258.7400,,,,,,,,,,-0.203,
+2026-11-30,TM,na,Consumer Cyclical,0,212.5100,,,,,,,,,,16.136,up
+2026-11-30,PDD,na,Consumer Cyclical,1,88.1600,,,,,,,,,,3.995,up
+2026-11-30,MAR,boring,Consumer Cyclical,0,420.9500,,,,,,,,,,3.431,up
+2026-11-30,ABNB,mixed,Consumer Cyclical,1,178.1100,,,,,,,,,,5.462,up
+2026-11-30,MELI,turnaround,Consumer Cyclical,1,1542.0000,,,,,,,,,,-4.427,down
+2026-11-30,DASH,na,Consumer Cyclical,1,168.1200,,,,,,,,,,7.374,up
+2026-11-30,ROST,post_growth,Consumer Cyclical,0,216.5100,,,,,,,,,,2.681,
+2026-11-30,NKE,mixed,Consumer Cyclical,1,36.2700,,,,,,,,,,-27.172,down
+2026-11-30,CVNA,turnaround,Consumer Cyclical,1,70.9900,,,,,,,,,,5.448,up
+2026-11-30,F,post_growth,Consumer Cyclical,0,12.3100,,,,,,,,,,1.261,
+2026-11-30,CMG,turnaround,Consumer Cyclical,0,37.2200,,,,,,,,,,-5.296,down
+2026-11-30,VIK,mixed,Consumer Cyclical,1,99.5700,,,,,,,,,,-9.793,down
+2026-11-30,HMC,na,Consumer Cyclical,0,33.8400,,,,,,,,,,41.352,up
+2026-11-30,DHI,turnaround,Consumer Cyclical,1,151.7200,,,,,,,,,,-24.691,down
+2026-11-30,JD,na,Consumer Cyclical,0,26.6000,,,,,,,,,,-8.758,down
+2026-11-30,SN,positive,Consumer Cyclical,1,235.7000,,,,,,,,,,2.572,
+2026-11-30,TCOM,na,Consumer Cyclical,0,41.2400,,,,,,,,,,3.464,up
+2026-11-30,TPR,boring,Consumer Cyclical,1,130.2500,,,,,,,,,,4.457,up
+2026-11-30,LVS,turnaround,Consumer Cyclical,0,38.7700,,,,,,,,,,-9.523,down
+2026-11-30,PHM,mixed,Consumer Cyclical,1,130.3600,,,,,,,,,,-8.485,down
+2026-11-30,SW,na,Consumer Cyclical,1,43.2400,,,,,,,,,,-24.836,down
+2026-11-30,BBY,mixed,Consumer Cyclical,1,102.7500,,,,,,,,,,4.288,up
+2026-11-30,LEN,mixed,Consumer Cyclical,1,82.2800,,,,,,,,,,-11.031,down
+2026-11-30,AS,positive,Consumer Cyclical,1,31.1800,,,,,,,,,,4.259,up
+2026-11-30,IP,turnaround,Consumer Cyclical,1,33.4000,,,,,,,,,,-23.752,down
+2026-11-30,H,positive,Consumer Cyclical,0,186.1500,,,,,,,,,,11.032,up
+2026-11-30,HTHT,na,Consumer Cyclical,0,51.8800,,,,,,,,,,3.141,up
+2026-11-30,HAS,post_growth,Consumer Cyclical,0,112.0600,,,,,,,,,,15.471,up
+2026-11-30,NVR,mixed,Consumer Cyclical,1,5858.5300,,,,,,,,,,-6.810,down
+2026-11-30,SGI,mixed,Consumer Cyclical,1,63.2800,,,,,,,,,,-3.769,down
+2026-11-30,DKS,mixed,Consumer Cyclical,1,150.5500,,,,,,,,,,3.356,up
+2026-11-30,W,mixed,Consumer Cyclical,1,97.1500,,,,,,,,,,6.021,up
+2026-11-30,GME,mixed,Consumer Cyclical,1,25.5700,,,,,,,,,,3.077,up
+2026-11-30,TXRH,mixed,Consumer Cyclical,1,186.7600,,,,,,,,,,-4.616,down
+2026-11-30,FLUT,negative,Consumer Cyclical,1,70.3500,,,,,,,,,,-17.395,down
+2026-11-30,FIVE,mixed,Consumer Cyclical,1,216.0600,,,,,,,,,,11.667,up
+2026-11-30,LULU,negative,Consumer Cyclical,1,101.0600,,,,,,,,,,-12.241,down
+2026-11-30,DECK,mixed,Consumer Cyclical,1,83.4200,,,,,,,,,,4.250,up
+2026-11-30,STLA,na,Consumer Cyclical,1,3.7000,,,,,,,,,,-39.318,down
+2026-11-30,ONON,na,Consumer Cyclical,1,30.9100,,,,,,,,,,6.407,up
+2026-11-30,SCI,boring,Consumer Cyclical,0,71.9000,,,,,,,,,,-4.514,down
+2026-11-30,MUSA,post_growth,Consumer Cyclical,0,496.7000,,,,,,,,,,1.039,
+2026-11-30,WYNN,mixed,Consumer Cyclical,1,87.1700,,,,,,,,,,-19.764,down
+2026-11-30,DKNG,na,Consumer Cyclical,1,17.8300,,,,,,,,,,-73.005,down
+2026-11-30,MGM,negative,Consumer Cyclical,1,34.7400,,,,,,,,,,-18.853,down
+2026-11-30,EAT,mixed,Consumer Cyclical,1,209.4500,,,,,,,,,,3.576,up
+2026-11-30,VSXY,positive,Consumer Cyclical,1,103.0800,,,,,,,,,,4.393,up
+2026-11-30,VFC,positive,Consumer Cyclical,1,20.8000,,,,,,,,,,8.693,up
+2026-11-30,NCLH,negative,Consumer Cyclical,1,17.5200,,,,,,,,,,12.242,up
+2026-11-30,ANF,post_growth,Consumer Cyclical,1,186.1200,,,,,,,,,,0.412,
+2026-11-30,APTV,value_trap,Consumer Cyclical,1,37.7100,,,,,,,,,,-0.706,
+2026-11-30,CROX,boring,Consumer Cyclical,1,160.9300,,,,,,,,,,5.004,up
+2026-11-30,KMX,mixed,Consumer Cyclical,1,51.3200,,,,,,,,,,18.148,up
+2026-11-30,NIO,na,Consumer Cyclical,1,2.8900,,,,,,,,,,-156.457,down
+2026-11-30,ETSY,na,Consumer Cyclical,1,78.6400,,,,,,,,,,22.380,up
+2026-11-30,GIL,boring,Consumer Cyclical,1,35.8400,,,,,,,,,,-17.875,down
+2026-11-30,CAVA,turnaround,Consumer Cyclical,1,56.7700,,,,,,,,,,-3.764,
+2026-11-30,IBP,mixed,Consumer Cyclical,1,235.4900,,,,,,,,,,-3.883,down
+2026-11-30,M,value_trap,Consumer Cyclical,1,24.7100,,,,,,,,,,3.115,up
+2026-11-30,GLBE,positive,Consumer Cyclical,1,37.9100,,,,,,,,,,3.852,up
+2026-11-30,URBN,post_growth,Consumer Cyclical,1,72.6900,,,,,,,,,,0.906,
+2026-11-30,AN,boring,Consumer Cyclical,1,183.9900,,,,,,,,,,-5.606,down
+2026-11-30,JMKE,na,Consumer Cyclical,1,17.5400,,,,,,,,,,-63.008,down
+2026-11-30,CAKE,mixed,Consumer Cyclical,1,111.6000,,,,,,,,,,4.712,up
+2026-11-30,SGHC,mixed,Consumer Cyclical,0,10.7800,,,,,,,,,,4.915,up
+2026-11-30,BYD,value_trap,Consumer Cyclical,0,76.3900,,,,,,,,,,-0.590,
+2026-11-30,CVCO,mixed,Consumer Cyclical,1,705.6700,,,,,,,,,,9.418,up
+2026-11-30,SKY,turnaround,Consumer Cyclical,1,98.2200,,,,,,,,,,-2.560,
+2026-11-30,ALH,mixed,Consumer Cyclical,0,26.0100,,,,,,,,,,3.276,up
+2026-11-30,BROS,mixed,Consumer Cyclical,1,36.9400,,,,,,,,,,-5.724,down
+2026-11-30,LKQ,value_trap,Consumer Cyclical,1,19.9000,,,,,,,,,,-17.758,down
+2026-11-30,MMYT,positive,Consumer Cyclical,1,52.7300,,,,,,,,,,-0.837,
+2026-11-30,MTN,positive,Consumer Cyclical,1,137.5100,,,,,,,,,,-13.045,down
+2026-11-30,SON,value_trap,Consumer Cyclical,0,48.4300,,,,,,,,,,-7.416,down
+2026-11-30,GOLF,post_growth,Consumer Cyclical,0,83.1400,,,,,,,,,,-8.679,down
+2026-11-30,BC,positive,Consumer Cyclical,1,73.9600,,,,,,,,,,2.335,
+2026-11-30,KTB,turnaround,Consumer Cyclical,1,82.5300,,,,,,,,,,2.205,
+2026-11-30,WING,mixed,Consumer Cyclical,1,162.9400,,,,,,,,,,-6.820,down
+2026-11-30,DOO,na,Consumer Cyclical,1,61.7700,,,,,,,,,,29.091,up
+2026-11-30,SIG,mixed,Consumer Cyclical,1,113.3000,,,,,,,,,,7.889,up
+2026-11-30,ASO,boring,Consumer Cyclical,1,69.8400,,,,,,,,,,3.051,up
+2026-11-30,MTH,negative,Consumer Cyclical,1,64.5900,,,,,,,,,,-14.630,down
+2026-11-30,MAT,value_trap,Consumer Cyclical,1,14.1800,,,,,,,,,,3.541,up
+2026-11-30,GNTX,boring,Consumer Cyclical,0,19.5900,,,,,,,,,,-4.493,down
+2026-11-30,COLM,post_growth,Consumer Cyclical,0,78.0300,,,,,,,,,,5.431,up
+2026-11-30,THO,mixed,Consumer Cyclical,1,75.8300,,,,,,,,,,-20.795,down
+2026-11-30,MBLY,post_growth,Consumer Cyclical,1,4.5700,,,,,,,,,,0.723,
+2026-11-30,PII,turnaround,Consumer Cyclical,1,68.1600,,,,,,,,,,14.240,up
+2026-11-30,GEF,boring,Consumer Cyclical,0,69.5900,,,,,,,,,,-6.508,down
+2026-11-30,FIGS,mixed,Consumer Cyclical,1,22.7200,,,,,,,,,,14.398,up
+2026-11-30,ZGN,na,Consumer Cyclical,1,13.7600,,,,,,,,,,-6.552,down
+2026-11-30,BBWI,negative,Consumer Cyclical,1,18.7000,,,,,,,,,,0.308,
+2026-11-30,AEO,post_growth,Consumer Cyclical,1,21.9500,,,,,,,,,,29.598,up
+2026-11-30,ABG,turnaround,Consumer Cyclical,1,203.9700,,,,,,,,,,-6.605,down
+2026-11-30,GEF-B,boring,Consumer Cyclical,0,98.0700,,,,,,,,,,-5.121,down
+2026-11-30,PTRN,turnaround,Consumer Cyclical,1,20.2200,,,,,,,,,,1.722,
+2026-11-30,GPK,turnaround,Consumer Cyclical,1,12.0200,,,,,,,,,,-6.005,down
+2026-11-30,HGV,post_growth,Consumer Cyclical,1,45.3600,,,,,,,,,,33.044,up
+2026-11-30,HOG,turnaround,Consumer Cyclical,1,33.9500,,,,,,,,,,10.267,up
+2026-11-30,SHAK,turnaround,Consumer Cyclical,1,80.4400,,,,,,,,,,8.197,up
+2026-11-30,MHO,mixed,Consumer Cyclical,1,129.0100,,,,,,,,,,-13.348,down
+2026-11-30,OSW,boring,Consumer Cyclical,1,32.0200,,,,,,,,,,4.340,up
+2026-11-30,KSS,post_growth,Consumer Cyclical,1,27.7300,,,,,,,,,,77.571,up
+2026-11-30,GPI,value_trap,Consumer Cyclical,1,262.8700,,,,,,,,,,-6.786,down
+2026-11-30,KBH,turnaround,Consumer Cyclical,1,48.5500,,,,,,,,,,-3.826,down
+2026-11-30,CALY,na,Consumer Cyclical,1,16.2100,,,,,,,,,,21.988,up
+2026-11-30,SHOO,positive,Consumer Cyclical,1,38.4200,,,,,,,,,,-0.030,
+2026-11-30,PATK,turnaround,Consumer Cyclical,1,85.5300,,,,,,,,,,-1.191,
+2026-11-30,AAP,positive,Consumer Cyclical,1,44.1600,,,,,,,,,,-3.451,
+2026-11-30,LIND,na,Consumer Cyclical,1,40.5600,,,,,,,,,,-68.706,down
+2026-11-30,RRR,na,Consumer Cyclical,1,44.4800,,,,,,,,,,-24.839,down
+2026-11-30,BOBS,turnaround,Consumer Cyclical,1,20.2700,,,,,,,,,,0.225,
+2026-11-30,PTON,post_growth,Consumer Cyclical,1,5.6500,,,,,,,,,,22.811,up
+2026-11-30,PENN,turnaround,Consumer Cyclical,1,18.6800,,,,,,,,,,12.114,up
+2026-11-30,GRBK,negative,Consumer Cyclical,1,58.9400,,,,,,,,,,-6.538,down
+2026-11-30,PHIN,mixed,Consumer Cyclical,1,68.3900,,,,,,,,,,4.137,up
+2026-11-30,BKE,value_trap,Consumer Cyclical,1,43.4000,,,,,,,,,,0.118,
+2026-11-30,DAN,na,Consumer Cyclical,1,22.7900,,,,,,,,,,-24.880,down
+2026-11-30,HSAI,na,Consumer Cyclical,1,13.6400,,,,,,,,,,-25.645,down
+2026-11-30,WWW,post_growth,Consumer Cyclical,1,26.0300,,,,,,,,,,21.414,up
+2026-11-30,BGSI,mixed,Consumer Cyclical,1,76.8300,,,,,,,,,,-14.619,down
+2026-11-30,VC,turnaround,Consumer Cyclical,1,82.0800,,,,,,,,,,-25.441,down
+2026-11-30,UAA,turnaround,Consumer Cyclical,1,4.6700,,,,,,,,,,-11.167,down
+2026-11-30,TGT,post_growth,Consumer Defensive,0,170.9900,,,,,,,,,,7.227,up
+2026-11-30,KMB,mixed,Consumer Defensive,0,107.8000,,,,,,,,,,-8.482,down
+2026-11-30,FMX,na,Consumer Defensive,0,128.2600,,,,,,,,,,-13.227,down
+2026-11-30,JBS,na,Consumer Defensive,1,12.7700,,,,,,,,,,-16.093,down
+2026-11-30,EL,positive,Consumer Defensive,1,114.9400,,,,,,,,,,7.601,up
+2026-11-30,HSY,mixed,Consumer Defensive,0,178.0600,,,,,,,,,,2.166,up
+2026-11-30,ADM,post_growth,Consumer Defensive,0,67.0000,,,,,,,,,,3.766,up
+2026-11-30,KHC,negative,Consumer Defensive,0,25.3500,,,,,,,,,,2.102,up
+2026-11-30,DLTR,post_growth,Consumer Defensive,1,147.3100,,,,,,,,,,3.908,up
+2026-11-30,KOF,na,Consumer Defensive,0,117.8600,,,,,,,,,,-7.313,down
+2026-11-30,USFD,positive,Consumer Defensive,0,112.0100,,,,,,,,,,-0.924,
+2026-11-30,STZ,value_trap,Consumer Defensive,0,139.3600,,,,,,,,,,0.142,
+2026-11-30,TSN,mixed,Consumer Defensive,0,62.8000,,,,,,,,,,-20.442,down
+2026-11-30,GIS,value_trap,Consumer Defensive,1,34.3900,,,,,,,,,,-0.242,
+2026-11-30,PFGC,positive,Consumer Defensive,0,110.0300,,,,,,,,,,0.020,
+2026-11-30,BG,positive,Consumer Defensive,1,89.4300,,,,,,,,,,-0.354,
+2026-11-30,SJM,post_growth,Consumer Defensive,0,130.4600,,,,,,,,,,3.448,up
+2026-11-30,BJ,boring,Consumer Defensive,0,98.6700,,,,,,,,,,4.017,up
+2026-11-30,PRMB,boring,Consumer Defensive,1,22.9400,,,,,,,,,,1.998,up
+2026-11-30,EDU,positive,Consumer Defensive,1,52.1100,,,,,,,,,,-2.655,
+2026-11-30,DAR,na,Consumer Defensive,1,48.8900,,,,,,,,,,6.353,up
+2026-11-30,SFD,value_trap,Consumer Defensive,0,18.7400,,,,,,,,,,-32.142,down
+2026-11-30,TAP,negative,Consumer Defensive,1,39.2100,,,,,,,,,,-5.885,down
+2026-11-30,CPB,turnaround,Consumer Defensive,1,24.0200,,,,,,,,,,-12.204,down
+2026-11-30,LW,boring,Consumer Defensive,1,51.3700,,,,,,,,,,5.700,up
+2026-11-30,CAG,value_trap,Consumer Defensive,1,14.7900,,,,,,,,,,0.636,
+2026-11-30,PPC,turnaround,Consumer Defensive,0,28.9400,,,,,,,,,,-15.815,down
+2026-11-30,ELF,mixed,Consumer Defensive,1,115.7200,,,,,,,,,,8.128,up
+2026-11-30,ACI,negative,Consumer Defensive,1,12.2800,,,,,,,,,,-3.176,down
+2026-11-30,OLLI,mixed,Consumer Defensive,1,95.2600,,,,,,,,,,3.791,up
+2026-11-30,TAL,mixed,Consumer Defensive,1,10.0200,,,,,,,,,,-17.631,down
+2026-11-30,INGR,turnaround,Consumer Defensive,0,88.9200,,,,,,,,,,-10.553,down
+2026-11-30,PSMT,na,Consumer Defensive,0,174.2600,,,,,,,,,,-6.937,down
+2026-11-30,SFM,negative,Consumer Defensive,1,49.6800,,,,,,,,,,-11.292,down
+2026-11-30,CHEF,positive,Consumer Defensive,1,101.7900,,,,,,,,,,0.698,
+2026-11-30,COTY,post_growth,Consumer Defensive,1,4.4000,,,,,,,,,,3.524,up
+2026-11-30,CVSA,mixed,Consumer Defensive,1,112.8800,,,,,,,,,,2.672,up
+2026-11-30,POST,turnaround,Consumer Defensive,0,83.7300,,,,,,,,,,-6.258,down
+2026-11-30,FIZZ,turnaround,Consumer Defensive,0,36.9300,,,,,,,,,,-6.324,down
+2026-11-30,COCO,mixed,Consumer Defensive,1,59.2900,,,,,,,,,,5.419,up
+2026-11-30,LRN,boring,Consumer Defensive,1,77.7700,,,,,,,,,,3.094,up
+2026-11-30,CALM,mixed,Consumer Defensive,1,67.5100,,,,,,,,,,-303.061,down
+2026-11-30,MZTI,turnaround,Consumer Defensive,0,112.5200,,,,,,,,,,-11.806,down
+2026-11-30,FRPT,mixed,Consumer Defensive,1,61.5600,,,,,,,,,,20.588,up
+2026-11-30,UNFI,positive,Consumer Defensive,1,48.3900,,,,,,,,,,4.295,up
+2026-11-30,NWL,post_growth,Consumer Defensive,1,5.9500,,,,,,,,,,-0.672,
+2026-11-30,MH,value_trap,Consumer Defensive,1,12.5600,,,,,,,,,,-0.292,
+2026-11-30,CENT,na,Consumer Defensive,1,36.7900,,,,,,,,,,-7.330,down
+2026-11-30,SAM,turnaround,Consumer Defensive,1,212.0600,,,,,,,,,,3.720,up
+2026-11-30,CENTA,turnaround,Consumer Defensive,1,31.9900,,,,,,,,,,-7.330,down
+2026-11-30,CVX,post_growth,Energy,0,211.9900,,,,,,,,,,14.940,
+2026-11-30,SHEL,post_growth,Energy,0,95.8000,,,,,,,,,,24.296,
+2026-11-30,TTE,value_trap,Energy,0,86.1500,,,,,,,,,,21.323,
+2026-11-30,BP,post_growth,Energy,0,43.5800,,,,,,,,,,41.025,up
+2026-11-30,ENB,na,Energy,0,47.5100,,,,,,,,,,-0.773,down
+2026-11-30,MPC,na,Energy,1,371.6400,,,,,,,,,,32.972,up
+2026-11-30,PSX,na,Energy,1,245.9200,,,,,,,,,,34.282,up
+2026-11-30,VLO,na,Energy,1,339.6500,,,,,,,,,,39.536,up
+2026-11-30,EQNR,post_growth,Energy,1,39.5000,,,,,,,,,,16.169,
+2026-11-30,WMB,boring,Energy,0,67.6600,,,,,,,,,,-1.809,down
+2026-11-30,E,na,Energy,0,53.7200,,,,,,,,,,28.945,up
+2026-11-30,SU,na,Energy,1,65.7400,,,,,,,,,,26.966,up
+2026-11-30,SLB,turnaround,Energy,1,49.4200,,,,,,,,,,-2.036,down
+2026-11-30,OXY,post_growth,Energy,0,55.1300,,,,,,,,,,25.514,
+2026-11-30,CVE,na,Energy,1,27.8300,,,,,,,,,,34.042,up
+2026-11-30,BKR,turnaround,Energy,1,47.8900,,,,,,,,,,-4.310,down
+2026-11-30,EQT,boring,Energy,0,51.9900,,,,,,,,,,-7.042,down
+2026-11-30,VG,post_growth,Energy,1,12.2800,,,,,,,,,,36.455,up
+2026-11-30,CCJ,na,Energy,1,65.6400,,,,,,,,,,-21.324,down
+2026-11-30,HAL,turnaround,Energy,0,32.4400,,,,,,,,,,-0.733,down
+2026-11-30,EXE,mixed,Energy,0,86.7900,,,,,,,,,,-1.734,down
+2026-11-30,PAA,turnaround,Energy,0,23.8300,,,,,,,,,,-16.897,down
+2026-11-30,APA,value_trap,Energy,1,46.7700,,,,,,,,,,25.967,
+2026-11-30,DINO,na,Energy,1,89.2900,,,,,,,,,,81.090,up
+2026-11-30,YPF,na,Energy,1,33.1100,,,,,,,,,,32.722,up
+2026-11-30,DTM,boring,Energy,0,116.4400,,,,,,,,,,-0.817,down
+2026-11-30,AR,mixed,Energy,1,37.4100,,,,,,,,,,-2.485,down
+2026-11-30,FRO,na,Energy,1,48.4100,,,,,,,,,,64.485,up
+2026-11-30,AM,turnaround,Energy,0,20.7500,,,,,,,,,,-35.710,down
+2026-11-30,CHRD,post_growth,Energy,0,136.1600,,,,,,,,,,26.313,up
+2026-11-30,PBF,turnaround,Energy,1,59.0500,,,,,,,,,,49.652,up
+2026-11-30,NFG,turnaround,Energy,0,74.3800,,,,,,,,,,-12.115,down
+2026-11-30,NE,mixed,Energy,1,39.8600,,,,,,,,,,-156.843,down
+2026-11-30,NOV,positive,Energy,0,17.3800,,,,,,,,,,2.988,
+2026-11-30,RIG,na,Energy,1,5.0800,,,,,,,,,,-1.438,down
+2026-11-30,VAL,turnaround,Energy,1,78.1400,,,,,,,,,,-15.913,down
+2026-11-30,INSW,na,Energy,1,104.3900,,,,,,,,,,73.684,up
+2026-11-30,CMBT,turnaround,Energy,1,18.1700,,,,,,,,,,96.413,up
+2026-11-30,AROC,turnaround,Energy,1,27.6800,,,,,,,,,,-1.639,down
+2026-11-30,MUR,post_growth,Energy,1,32.8800,,,,,,,,,,48.949,up
+2026-11-30,KNTK,turnaround,Energy,0,56.3800,,,,,,,,,,-2.683,down
+2026-11-30,SEI,mixed,Energy,1,64.7100,,,,,,,,,,65.274,up
+2026-11-30,KGS,mixed,Energy,1,43.7200,,,,,,,,,,-3.257,down
+2026-11-30,STNG,post_growth,Energy,1,81.1000,,,,,,,,,,36.931,up
+2026-11-30,CNR,turnaround,Energy,1,83.8100,,,,,,,,,,-5.708,down
+2026-11-30,TDW,turnaround,Energy,1,79.4100,,,,,,,,,,-16.739,down
+2026-11-30,CRK,turnaround,Energy,1,12.5200,,,,,,,,,,-33.895,down
+2026-11-30,HP,turnaround,Energy,1,36.5500,,,,,,,,,,62.914,up
+2026-11-30,DHT,na,Energy,1,22.2100,,,,,,,,,,85.001,up
+2026-11-30,CVI,turnaround,Energy,1,31.1500,,,,,,,,,,3612.331,up
+2026-11-30,DK,post_growth,Energy,1,54.1400,,,,,,,,,,90.422,up
+2026-11-30,TGS,na,Energy,1,20.9600,,,,,,,,,,-10.222,down
+2026-11-30,PARR,post_growth,Energy,1,61.8500,,,,,,,,,,39.562,up
+2026-11-30,TNK,post_growth,Energy,1,88.6400,,,,,,,,,,52.381,up
+2026-11-30,ARLP,turnaround,Energy,0,23.1800,,,,,,,,,,2.439,
+2026-11-30,DKL,turnaround,Energy,0,49.9700,,,,,,,,,,-16.682,down
+2026-11-30,BTE,na,Energy,1,4.0100,,,,,,,,,,106.667,up
+2026-11-30,SDRL,turnaround,Energy,1,43.1100,,,,,,,,,,67.312,up
+2026-11-30,TALO,turnaround,Energy,1,15.5200,,,,,,,,,,86.194,up
+2026-11-30,EFXT,positive,Energy,1,20.3900,,,,,,,,,,6.836,
+2026-11-30,NOG,turnaround,Energy,1,23.3100,,,,,,,,,,11.280,
+2026-11-30,LB,na,Energy,1,77.2100,,,,,,,,,,-2.027,down
+2026-11-30,NESR,positive,Energy,1,20.0300,,,,,,,,,,-12.974,down
+2026-11-30,LBRT,mixed,Energy,1,12.5100,,,,,,,,,,-25.101,down
+2026-11-30,BAC,mixed,Financial Services,0,48.6400,,,,,,,,,,-6.671,down
+2026-11-30,HSBC,boring,Financial Services,0,82.2700,,,,,,,,,,-4.098,down
+2026-11-30,AXP,boring,Financial Services,0,315.8500,,,,,,,,,,3.929,up
+2026-11-30,C,positive,Financial Services,0,117.1200,,,,,,,,,,1.999,
+2026-11-30,BLK,boring,Financial Services,0,1163.8000,,,,,,,,,,2.923,up
+2026-11-30,SAN,na,Financial Services,1,11.8100,,,,,,,,,,-7.167,down
+2026-11-30,SCHW,positive,Financial Services,0,93.8200,,,,,,,,,,-0.667,
+2026-11-30,HDB,na,Financial Services,0,28.7500,,,,,,,,,,-22.290,down
+2026-11-30,SMFG,na,Financial Services,0,23.1600,,,,,,,,,,-47.654,down
+2026-11-30,CB,mixed,Financial Services,0,377.2400,,,,,,,,,,5.023,up
+2026-11-30,UBS,mixed,Financial Services,0,45.6000,,,,,,,,,,28.968,up
+2026-11-30,PGR,mixed,Financial Services,0,231.6600,,,,,,,,,,3.145,up
+2026-11-30,BBVA,na,Financial Services,0,24.1600,,,,,,,,,,-2.532,down
+2026-11-30,IBN,na,Financial Services,0,36.4800,,,,,,,,,,8.334,up
+2026-11-30,MFG,na,Financial Services,1,9.8600,,,,,,,,,,5.736,up
+2026-11-30,COF,boring,Financial Services,0,183.8700,,,,,,,,,,6.596,up
+2026-11-30,BX,mixed,Financial Services,1,121.7100,,,,,,,,,,-1.447,down
+2026-11-30,ITUB,na,Financial Services,1,7.8100,,,,,,,,,,-10.233,down
+2026-11-30,KKR,post_growth,Financial Services,1,96.4300,,,,,,,,,,33.306,up
+2026-11-30,TRV,post_growth,Financial Services,0,403.6400,,,,,,,,,,7.953,up
+2026-11-30,APO,mixed,Financial Services,1,123.5800,,,,,,,,,,-2.394,down
+2026-11-30,AON,boring,Financial Services,0,342.3600,,,,,,,,,,-2.484,down
+2026-11-30,BCS,na,Financial Services,0,21.4500,,,,,,,,,,-3.548,down
+2026-11-30,LYG,na,Financial Services,0,4.9800,,,,,,,,,,3.903,up
+2026-11-30,ALL,value_trap,Financial Services,0,265.9500,,,,,,,,,,10.040,up
+2026-11-30,MET,boring,Financial Services,0,100.8600,,,,,,,,,,2.782,up
+2026-11-30,NU,positive,Financial Services,1,12.9700,,,,,,,,,,0.739,
+2026-11-30,AFL,mixed,Financial Services,0,126.2800,,,,,,,,,,8.068,up
+2026-11-30,DB,na,Financial Services,1,33.2400,,,,,,,,,,-6.884,down
+2026-11-30,TFC,mixed,Financial Services,0,47.8500,,,,,,,,,,-10.436,down
+2026-11-30,PYPL,boring,Financial Services,0,59.1600,,,,,,,,,,3.681,up
+2026-11-30,FITB,na,Financial Services,0,51.3600,,,,,,,,,,-1.389,down
+2026-11-30,VYLR,turnaround,Financial Services,0,67.5800,,,,,,,,,,-37.032,down
+2026-11-30,PRU,negative,Financial Services,0,121.3700,,,,,,,,,,-4.019,down
+2026-11-30,RKT,positive,Financial Services,1,14.6100,,,,,,,,,,-10.792,down
+2026-11-30,KB,na,Financial Services,0,110.7200,,,,,,,,,,-1.928,down
+2026-11-30,IX,na,Financial Services,0,35.3200,,,,,,,,,,-11.824,down
+2026-11-30,HIG,mixed,Financial Services,0,137.1700,,,,,,,,,,3.457,up
+2026-11-30,IBKR,positive,Financial Services,1,79.0500,,,,,,,,,,-0.412,
+2026-11-30,ACGL,mixed,Financial Services,0,109.1100,,,,,,,,,,9.113,up
+2026-11-30,BBD,na,Financial Services,1,2.8700,,,,,,,,,,-7.290,down
+2026-11-30,ARES,mixed,Financial Services,1,137.8800,,,,,,,,,,-3.581,down
+2026-11-30,PUK,mixed,Financial Services,0,25.2900,,,,,,,,,,-12.055,down
+2026-11-30,NTRS,post_growth,Financial Services,0,169.0500,,,,,,,,,,5.369,up
+2026-11-30,HBAN,boring,Financial Services,0,14.9000,,,,,,,,,,-3.256,down
+2026-11-30,SHG,na,Financial Services,0,64.2400,,,,,,,,,,10.121,up
+2026-11-30,CINF,mixed,Financial Services,0,189.8900,,,,,,,,,,12.012,up
+2026-11-30,NMR,na,Financial Services,0,9.2100,,,,,,,,,,6.816,up
+2026-11-30,CFG,positive,Financial Services,0,62.0900,,,,,,,,,,-0.097,
+2026-11-30,FCNCA,boring,Financial Services,0,2237.1400,,,,,,,,,,7.312,up
+2026-11-30,MKL,mixed,Financial Services,0,1954.1000,,,,,,,,,,18.327,up
+2026-11-30,RF,boring,Financial Services,0,27.7400,,,,,,,,,,2.970,up
+2026-11-30,PFG,boring,Financial Services,0,109.9900,,,,,,,,,,-3.512,down
+2026-11-30,LPLA,mixed,Financial Services,1,282.8600,,,,,,,,,,-2.577,down
+2026-11-30,KEY,positive,Financial Services,0,20.3400,,,,,,,,,,3.168,up
+2026-11-30,AFRM,turnaround,Financial Services,1,63.0200,,,,,,,,,,-3.147,down
+2026-11-30,CIB,na,Financial Services,0,83.8300,,,,,,,,,,-7.159,down
+2026-11-30,RGA,post_growth,Financial Services,0,275.7900,,,,,,,,,,6.354,up
+2026-11-30,SOFI,positive,Financial Services,1,13.4800,,,,,,,,,,1.464,
+2026-11-30,AIZ,post_growth,Financial Services,0,324.0300,,,,,,,,,,10.494,up
+2026-11-30,EQH,positive,Financial Services,0,55.0400,,,,,,,,,,2.276,
+2026-11-30,CG,turnaround,Financial Services,1,40.4200,,,,,,,,,,-0.561,
+2026-11-30,RNR,post_growth,Financial Services,0,341.6600,,,,,,,,,,14.518,up
+2026-11-30,ARCC,mixed,Financial Services,0,19.0300,,,,,,,,,,-1.541,down
+2026-11-30,AFG,post_growth,Financial Services,0,158.9000,,,,,,,,,,4.106,up
+2026-11-30,CNA,turnaround,Financial Services,0,48.2100,,,,,,,,,,3.704,up
+2026-11-30,IVZ,positive,Financial Services,1,29.2700,,,,,,,,,,-0.756,
+2026-11-30,PS,mixed,Financial Services,1,32.1600,,,,,,,,,,4.863,up
+2026-11-30,UNM,mixed,Financial Services,1,82.8300,,,,,,,,,,-3.118,down
+2026-11-30,CRCL,turnaround,Financial Services,1,48.3500,,,,,,,,,,18.530,up
+2026-11-30,FNF,value_trap,Financial Services,0,44.6300,,,,,,,,,,-5.309,down
+2026-11-30,GL,boring,Financial Services,0,154.6700,,,,,,,,,,-1.510,down
+2026-11-30,ALLY,positive,Financial Services,0,38.3800,,,,,,,,,,-4.668,down
+2026-11-30,SF,mixed,Financial Services,0,68.5500,,,,,,,,,,-5.131,down
+2026-11-30,SSB,turnaround,Financial Services,0,100.8900,,,,,,,,,,-1.381,
+2026-11-30,ORI,turnaround,Financial Services,0,40.4800,,,,,,,,,,-3.058,down
+2026-11-30,JEF,mixed,Financial Services,1,41.3600,,,,,,,,,,4.712,up
+2026-11-30,HLI,turnaround,Financial Services,0,135.4300,,,,,,,,,,4.399,up
+2026-11-30,AMG,post_growth,Financial Services,0,376.7100,,,,,,,,,,4.564,up
+2026-11-30,KNSL,mixed,Financial Services,0,409.3100,,,,,,,,,,4.388,up
+2026-11-30,JXN,positive,Financial Services,0,131.9600,,,,,,,,,,2.721,
+2026-11-30,MORN,mixed,Financial Services,1,232.1500,,,,,,,,,,6.534,up
+2026-11-30,TPG,mixed,Financial Services,1,49.0400,,,,,,,,,,-2.504,down
+2026-11-30,THG,mixed,Financial Services,0,246.8600,,,,,,,,,,4.551,up
+2026-11-30,BMNR,mixed,Financial Services,1,13.4600,,,,,,,,,,-3294.891,down
+2026-11-30,COLB,value_trap,Financial Services,0,28.9500,,,,,,,,,,1.895,
+2026-11-30,LNC,turnaround,Financial Services,0,41.6300,,,,,,,,,,-1.861,down
+2026-11-30,AXS,value_trap,Financial Services,0,107.6600,,,,,,,,,,0.737,
+2026-11-30,VLY,positive,Financial Services,0,14.0400,,,,,,,,,,1.590,
+2026-11-30,WAL,mixed,Financial Services,0,70.2300,,,,,,,,,,-1.801,down
+2026-11-30,FCFS,positive,Financial Services,1,175.3000,,,,,,,,,,-3.345,down
+2026-11-30,HUT,loss,Financial Services,1,56.3500,,,,,,,,,,-144.886,down
+2026-11-30,FAF,value_trap,Financial Services,0,64.8800,,,,,,,,,,-4.093,down
+2026-11-30,OMF,turnaround,Financial Services,0,57.7800,,,,,,,,,,-8.152,down
+2026-11-30,RLI,negative,Financial Services,0,67.2600,,,,,,,,,,13.099,up
+2026-11-30,SIGI,boring,Financial Services,0,104.2500,,,,,,,,,,7.054,up
+2026-11-30,FIGR,boring,Financial Services,1,26.8800,,,,,,,,,,28.307,up
+2026-11-30,GBCI,positive,Financial Services,0,45.4500,,,,,,,,,,-0.342,
+2026-11-30,MKTX,boring,Financial Services,0,165.5000,,,,,,,,,,-1.634,down
+2026-11-30,IFS,na,Financial Services,0,51.6000,,,,,,,,,,-5.914,down
+2026-11-30,MAIN,mixed,Financial Services,0,57.7600,,,,,,,,,,-2.763,down
+2026-11-30,BXSL,negative,Financial Services,0,22.9800,,,,,,,,,,0.757,
+2026-11-30,OBDC,value_trap,Financial Services,0,10.9100,,,,,,,,,,1.984,
+2026-11-30,OZK,value_trap,Financial Services,0,48.3600,,,,,,,,,,1.974,
+2026-11-30,CNO,post_growth,Financial Services,0,56.3900,,,,,,,,,,19.400,up
+2026-11-30,VIRT,post_growth,Financial Services,1,58.1300,,,,,,,,,,1.873,
+2026-11-30,KLAR,na,Financial Services,1,13.5100,,,,,,,,,,-188.833,down
+2026-11-30,SEZL,positive,Financial Services,1,147.4600,,,,,,,,,,4.101,up
+2026-11-30,HLNE,post_growth,Financial Services,1,88.8800,,,,,,,,,,4.763,up
+2026-11-30,GGAL,na,Financial Services,1,29.2000,,,,,,,,,,-18.171,down
+2026-11-30,SNEX,turnaround,Financial Services,1,37.9800,,,,,,,,,,-18.816,down
+2026-11-30,MRX,positive,Financial Services,1,63.5600,,,,,,,,,,20.623,up
+2026-11-30,RDN,boring,Financial Services,0,36.2200,,,,,,,,,,3.638,up
+2026-11-30,BWIN,mixed,Financial Services,0,32.2300,,,,,,,,,,-1.665,down
+2026-11-30,MCY,post_growth,Financial Services,1,81.2300,,,,,,,,,,16.170,up
+2026-11-30,TFSL,boring,Financial Services,0,15.6800,,,,,,,,,,-2.564,down
+2026-11-30,PIPR,turnaround,Financial Services,1,61.8800,,,,,,,,,,-10.190,down
+2026-11-30,ARX,mixed,Financial Services,0,19.9200,,,,,,,,,,-3.030,down
+2026-11-30,FULT,boring,Financial Services,0,22.8200,,,,,,,,,,3.544,up
+2026-11-30,PLMR,mixed,Financial Services,0,163.9600,,,,,,,,,,3.046,up
+2026-11-30,AVAL,na,Financial Services,1,3.5900,,,,,,,,,,26.215,up
+2026-11-30,UCB,boring,Financial Services,0,35.5600,,,,,,,,,,3.610,up
+2026-11-30,NNI,turnaround,Financial Services,0,120.3700,,,,,,,,,,0.400,
+2026-11-30,OTF,mixed,Financial Services,0,9.2300,,,,,,,,,,-2.370,down
+2026-11-30,FLG,na,Financial Services,0,10.4900,,,,,,,,,,-68.168,down
+2026-11-30,STEP,mixed,Financial Services,1,49.9100,,,,,,,,,,3.680,up
+2026-11-30,ENVA,positive,Financial Services,1,167.7300,,,,,,,,,,0.528,
+2026-11-30,LAZ,turnaround,Financial Services,1,37.8500,,,,,,,,,,-47.163,down
+2026-11-30,MC,turnaround,Financial Services,1,52.9700,,,,,,,,,,-4.542,down
+2026-11-30,NP,positive,Financial Services,0,28.2400,,,,,,,,,,2.149,
+2026-11-30,WSFS,mixed,Financial Services,0,76.3700,,,,,,,,,,3.218,up
+2026-11-30,HG,post_growth,Financial Services,0,38.2000,,,,,,,,,,19.602,up
+2026-11-30,INDB,positive,Financial Services,0,80.7500,,,,,,,,,,1.356,
+2026-11-30,PJT,mixed,Financial Services,1,144.5300,,,,,,,,,,-7.858,down
+2026-11-30,RNST,boring,Financial Services,0,39.3200,,,,,,,,,,-3.020,down
+2026-11-30,CNS,boring,Financial Services,1,68.8900,,,,,,,,,,-4.340,down
+2026-11-30,BMA,na,Financial Services,1,55.0900,,,,,,,,,,-2.973,down
+2026-11-30,BFH,boring,Financial Services,0,92.3200,,,,,,,,,,6.885,up
+2026-11-30,FIBK,turnaround,Financial Services,0,36.0700,,,,,,,,,,-0.960,
+2026-11-30,GBDC,negative,Financial Services,0,12.4800,,,,,,,,,,5.643,up
+2026-11-30,AGO,negative,Financial Services,0,72.1300,,,,,,,,,,6.318,up
+2026-11-30,FSK,negative,Financial Services,0,11.5700,,,,,,,,,,4.369,up
+2026-11-30,PFSI,turnaround,Financial Services,1,60.0500,,,,,,,,,,-21.274,down
+2026-11-30,MCHB,mixed,Financial Services,0,13.9200,,,,,,,,,,-1.624,down
+2026-11-30,SPNT,value_trap,Financial Services,0,26.6000,,,,,,,,,,8.714,up
+2026-11-30,AAMI,mixed,Financial Services,1,85.7800,,,,,,,,,,4.434,up
+2026-11-30,FG,turnaround,Financial Services,1,22.9600,,,,,,,,,,-15.887,down
+2026-11-30,SLM,turnaround,Financial Services,1,16.3400,,,,,,,,,,-35.493,down
+2026-11-30,CLBK,positive,Financial Services,0,10.8900,,,,,,,,,,,
+2026-11-30,BKU,mixed,Financial Services,0,42.0400,,,,,,,,,,-2.246,down
+2026-11-30,NMIH,mixed,Financial Services,1,38.2000,,,,,,,,,,-1.887,down
+2026-11-30,SLDE,value_trap,Financial Services,1,24.2700,,,,,,,,,,4.558,up
+2026-11-30,FHB,mixed,Financial Services,0,23.1300,,,,,,,,,,-4.293,down
+2026-11-30,SII,mixed,Financial Services,1,102.4100,,,,,,,,,,-7.503,down
+2026-11-30,IOND,na,Financial Services,1,57.9400,,,,,,,,,,-96.639,down
+2026-11-30,BANC,positive,Financial Services,0,16.4100,,,,,,,,,,21.320,up
+2026-11-30,APAM,negative,Financial Services,1,35.3700,,,,,,,,,,1.233,
+2026-11-30,PRCH,turnaround,Financial Services,1,21.6300,,,,,,,,,,81.250,up
+2026-11-30,FRME,turnaround,Financial Services,0,38.8900,,,,,,,,,,0.345,
+2026-11-30,BHF,negative,Financial Services,0,40.1300,,,,,,,,,,6.641,up
+2026-11-30,HCI,negative,Financial Services,0,185.4200,,,,,,,,,,16.755,up
+2026-11-30,PLGO,positive,Financial Services,0,27.9900,,,,,,,,,,11.531,up
+2026-11-30,LIFE,positive,Financial Services,1,33.4800,,,,,,,,,,9.014,up
+2026-11-30,MBIN,post_growth,Financial Services,0,46.8100,,,,,,,,,,9.369,up
+2026-11-30,PURR,turnaround,Financial Services,1,7.7400,,,,,,,,,,-58.333,down
+2026-11-30,HMN,value_trap,Financial Services,0,52.5800,,,,,,,,,,12.255,up
+2026-11-30,ECPG,mixed,Financial Services,1,101.9700,,,,,,,,,,18.550,up
+2026-11-30,EFSC,turnaround,Financial Services,0,59.5500,,,,,,,,,,-4.197,down
+2026-11-30,HGTY,na,Financial Services,1,16.0700,,,,,,,,,,365.423,up
+2026-11-30,INTR,na,Financial Services,1,4.7600,,,,,,,,,,-9.208,down
+2026-11-30,SRCE,mixed,Financial Services,0,85.8400,,,,,,,,,,4.926,up
+2026-11-30,OFG,value_trap,Financial Services,0,48.3400,,,,,,,,,,4.744,up
+2026-11-30,HTH,mixed,Financial Services,0,35.2800,,,,,,,,,,-6.406,down
+2026-11-30,LLY,positive,Healthcare,0,1394.3200,,,,,,,,,,-3.348,down
+2026-11-30,ABBV,mixed,Healthcare,0,291.1000,,,,,,,,,,-0.173,down
+2026-11-30,MRK,turnaround,Healthcare,0,142.1600,,,,,,,,,,1.466,
+2026-11-30,PFE,negative,Healthcare,0,28.5900,,,,,,,,,,2.494,
+2026-11-30,VRTX,mixed,Healthcare,0,517.7300,,,,,,,,,,-4.740,down
+2026-11-30,SNY,na,Healthcare,1,53.7100,,,,,,,,,,-0.282,down
+2026-11-30,BMY,mixed,Healthcare,0,62.1500,,,,,,,,,,-7.164,down
+2026-11-30,SYK,boring,Healthcare,1,326.8000,,,,,,,,,,-1.224,down
+2026-11-30,REGN,post_growth,Healthcare,1,969.6000,,,,,,,,,,28.902,up
+2026-11-30,ELV,value_trap,Healthcare,1,390.3400,,,,,,,,,,7.300,up
+2026-11-30,TAK,na,Healthcare,0,22.6600,,,,,,,,,,21.383,up
+2026-11-30,COR,boring,Healthcare,0,348.8500,,,,,,,,,,-0.732,down
+2026-11-30,BSX,value_trap,Healthcare,1,44.8000,,,,,,,,,,-3.997,down
+2026-11-30,ARGX,positive,Healthcare,1,997.8500,,,,,,,,,,4.749,
+2026-11-30,BDX,boring,Healthcare,0,216.7900,,,,,,,,,,-0.582,down
+2026-11-30,HUM,turnaround,Healthcare,1,413.0800,,,,,,,,,,4.428,
+2026-11-30,ONC,mixed,Healthcare,0,430.2600,,,,,,,,,,29.697,up
+2026-11-30,HLN,na,Healthcare,1,9.4300,,,,,,,,,,-2.263,down
+2026-11-30,BIIB,turnaround,Healthcare,0,260.8900,,,,,,,,,,0.969,
+2026-11-30,ALC,boring,Healthcare,0,76.1700,,,,,,,,,,-0.174,down
+2026-11-30,GMAB,turnaround,Healthcare,1,57.8900,,,,,,,,,,8.934,up
+2026-11-30,ZTS,value_trap,Healthcare,1,81.3500,,,,,,,,,,2.044,
+2026-11-30,CNC,post_growth,Healthcare,1,66.5500,,,,,,,,,,8.327,up
+2026-11-30,RPRX,boring,Healthcare,0,69.5000,,,,,,,,,,-0.208,down
+2026-11-30,PHG,na,Healthcare,0,29.5300,,,,,,,,,,7.165,up
+2026-11-30,INCY,turnaround,Healthcare,0,120.6700,,,,,,,,,,-3.229,down
+2026-11-30,UTHR,turnaround,Healthcare,0,554.3500,,,,,,,,,,-5.950,down
+2026-11-30,THC,post_growth,Healthcare,1,281.6300,,,,,,,,,,6.477,up
+2026-11-30,ALNY,na,Healthcare,1,162.6300,,,,,,,,,,154.877,up
+2026-11-30,ASND,na,Healthcare,1,277.4100,,,,,,,,,,10.854,up
+2026-11-30,EXEL,boring,Healthcare,0,67.3800,,,,,,,,,,6.100,up
+2026-11-30,JAZZ,positive,Healthcare,0,248.0200,,,,,,,,,,-40.499,down
+2026-11-30,BAX,negative,Healthcare,1,26.6500,,,,,,,,,,2.838,
+2026-11-30,BTSG,positive,Healthcare,1,66.2200,,,,,,,,,,5.663,up
+2026-11-30,SNN,boring,Healthcare,0,31.0200,,,,,,,,,,-3.403,down
+2026-11-30,PEN,mixed,Healthcare,0,322.7500,,,,,,,,,,-0.497,down
+2026-11-30,BMRN,turnaround,Healthcare,1,65.0500,,,,,,,,,,-40.246,down
+2026-11-30,COO,mixed,Healthcare,1,60.8200,,,,,,,,,,-2.078,down
+2026-11-30,TECH,boring,Healthcare,0,72.8800,,,,,,,,,,-1.474,down
+2026-11-30,ALGN,boring,Healthcare,1,161.7000,,,,,,,,,,-1.416,down
+2026-11-30,MOH,turnaround,Healthcare,1,208.5100,,,,,,,,,,0.623,
+2026-11-30,HALO,positive,Healthcare,1,94.7900,,,,,,,,,,3.618,
+2026-11-30,UHS,mixed,Healthcare,1,186.4800,,,,,,,,,,-0.375,down
+2026-11-30,TGTX,turnaround,Healthcare,1,68.8900,,,,,,,,,,-17.726,down
+2026-11-30,FMS,na,Healthcare,1,20.0500,,,,,,,,,,19.333,up
+2026-11-30,DVA,mixed,Healthcare,1,165.3100,,,,,,,,,,-0.581,down
+2026-11-30,ATR,turnaround,Healthcare,0,145.1700,,,,,,,,,,0.932,
+2026-11-30,PTGX,na,Healthcare,1,140.6600,,,,,,,,,,6.971,up
+2026-11-30,HNGE,turnaround,Healthcare,1,108.5400,,,,,,,,,,6.101,up
+2026-11-30,ALKS,negative,Healthcare,1,51.3100,,,,,,,,,,25.617,up
+2026-11-30,OSCR,turnaround,Healthcare,1,27.2000,,,,,,,,,,41.706,up
+2026-11-30,KNSA,positive,Healthcare,1,102.2000,,,,,,,,,,26.998,up
+2026-11-30,TXG,na,Healthcare,1,58.2100,,,,,,,,,,138.095,up
+2026-11-30,AMRX,mixed,Healthcare,1,21.7400,,,,,,,,,,7.606,up
+2026-11-30,CORT,positive,Healthcare,1,67.1800,,,,,,,,,,7.657,up
+2026-11-30,BLCO,positive,Healthcare,1,20.4300,,,,,,,,,,17.371,up
+2026-11-30,LNTH,mixed,Healthcare,0,102.0600,,,,,,,,,,10.714,up
+2026-11-30,TFX,mixed,Healthcare,0,166.5100,,,,,,,,,,8.470,up
+2026-11-30,SUPN,post_growth,Healthcare,0,30.5400,,,,,,,,,,-16.301,down
+2026-11-30,GRFS,na,Healthcare,0,8.5800,,,,,,,,,,-20.371,down
+2026-11-30,RDNT,positive,Healthcare,1,72.8900,,,,,,,,,,11.389,up
+2026-11-30,TVTX,na,Healthcare,1,56.0100,,,,,,,,,,-55.003,down
+2026-11-30,MMED,turnaround,Healthcare,1,18.9200,,,,,,,,,,-53.677,down
+2026-11-30,LFST,mixed,Healthcare,1,13.9900,,,,,,,,,,-2.638,down
+2026-11-30,EWTX,negative,Healthcare,1,48.0100,,,,,,,,,,489.606,up
+2026-11-30,CAI,turnaround,Healthcare,1,18.1800,,,,,,,,,,-21.987,down
+2026-11-30,DOCS,turnaround,Healthcare,1,28.9400,,,,,,,,,,-0.375,down
+2026-11-30,PTCT,turnaround,Healthcare,1,61.4600,,,,,,,,,,-41.441,down
+2026-11-30,LQDA,na,Healthcare,1,56.7600,,,,,,,,,,-97.725,down
+2026-11-30,BLLN,post_growth,Healthcare,1,105.6600,,,,,,,,,,21.223,up
+2026-11-30,SHC,boring,Healthcare,0,16.1100,,,,,,,,,,-0.174,down
+2026-11-30,CDNA,post_growth,Healthcare,1,78.8300,,,,,,,,,,46.586,up
+2026-11-30,STVN,na,Healthcare,1,14.9600,,,,,,,,,,-3.416,down
+2026-11-30,ARQT,turnaround,Healthcare,1,30.3900,,,,,,,,,,-20.533,down
+2026-11-30,OGN,value_trap,Healthcare,0,13.9200,,,,,,,,,,-5.105,down
+2026-11-30,AXGN,positive,Healthcare,1,61.1100,,,,,,,,,,20.946,up
+2026-11-30,SGRY,negative,Healthcare,0,26.4000,,,,,,,,,,-13.527,down
+2026-11-30,LEGN,turnaround,Healthcare,1,17.7000,,,,,,,,,,,
+2026-11-30,TMDX,turnaround,Healthcare,1,95.9700,,,,,,,,,,7.114,up
+2026-11-30,IRTC,turnaround,Healthcare,1,99.0300,,,,,,,,,,119.795,up
+2026-11-30,PRVA,turnaround,Healthcare,0,25.9000,,,,,,,,,,-1.947,down
+2026-11-30,ACHC,turnaround,Healthcare,1,35.2500,,,,,,,,,,12.221,up
+2026-11-30,BHC,post_growth,Healthcare,1,8.5600,,,,,,,,,,9.842,up
+2026-11-30,ACAD,turnaround,Healthcare,1,18.0600,,,,,,,,,,28.659,up
+2026-11-30,VCEL,positive,Healthcare,1,61.0500,,,,,,,,,,44.574,up
+2026-11-30,TLX,na,Healthcare,1,8.9300,,,,,,,,,,75.054,up
+2026-11-30,WRBY,positive,Healthcare,1,22.7300,,,,,,,,,,1.104,
+2026-11-30,ATRC,turnaround,Healthcare,1,53.7900,,,,,,,,,,51.594,up
+2026-11-30,HCM,turnaround,Healthcare,1,15.2000,,,,,,,,,,40.207,up
+2026-11-30,PBH,boring,Healthcare,1,51.5400,,,,,,,,,,-1.423,down
+2026-11-30,ARDT,value_trap,Healthcare,1,16.3200,,,,,,,,,,21.195,up
+2026-11-30,PRGO,negative,Healthcare,1,16.0800,,,,,,,,,,4.781,
+2026-11-30,NEOG,mixed,Healthcare,1,10.1900,,,,,,,,,,7.526,up
+2026-11-30,VCYT,value_trap,Healthcare,1,27.3900,,,,,,,,,,1.511,
+2026-11-30,NEO,positive,Healthcare,1,16.3400,,,,,,,,,,11.640,up
+2026-11-30,AZTA,turnaround,Healthcare,1,49.7600,,,,,,,,,,-48.155,down
+2026-11-30,ZYME,turnaround,Healthcare,1,30.0000,,,,,,,,,,34.165,up
+2026-11-30,HRMY,positive,Healthcare,1,35.3000,,,,,,,,,,-8.810,down
+2026-11-30,CLOV,positive,Healthcare,1,3.8350,,,,,,,,,,0.000,
+2026-11-30,SPCX,na,Industrials,1,137.9200,,,,,,,,,,379.994,up
+2026-11-30,RTX,mixed,Industrials,0,199.0200,,,,,,,,,,6.638,up
+2026-11-30,CAT,mixed,Industrials,1,572.2800,,,,,,,,,,-1.012,down
+2026-11-30,DE,mixed,Industrials,0,658.9600,,,,,,,,,,-12.331,down
+2026-11-30,LMT,post_growth,Industrials,0,610.6500,,,,,,,,,,0.504,
+2026-11-30,PH,boring,Industrials,0,930.8800,,,,,,,,,,4.795,up
+2026-11-30,PWR,mixed,Industrials,1,596.2500,,,,,,,,,,8.710,up
+2026-11-30,HWM,mixed,Industrials,1,221.2900,,,,,,,,,,8.762,up
+2026-11-30,JCI,boring,Industrials,1,139.7700,,,,,,,,,,4.809,up
+2026-11-30,CP,na,Industrials,0,93.1800,,,,,,,,,,-1.569,down
+2026-11-30,HON,turnaround,Industrials,0,228.1800,,,,,,,,,,1.260,
+2026-11-30,VRT,positive,Industrials,1,187.7400,,,,,,,,,,7.203,up
+2026-11-30,RELX,na,Industrials,0,40.0300,,,,,,,,,,-1.835,down
+2026-11-30,URI,boring,Industrials,1,1079.7600,,,,,,,,,,5.804,up
+2026-11-30,CMI,mixed,Industrials,1,434.9800,,,,,,,,,,-3.851,down
+2026-11-30,BE,na,Industrials,1,192.4200,,,,,,,,,,21.448,up
+2026-11-30,PCAR,mixed,Industrials,0,107.5500,,,,,,,,,,-1.761,down
+2026-11-30,DAL,turnaround,Industrials,1,83.8300,,,,,,,,,,-18.428,down
+2026-11-30,TRI,mixed,Industrials,1,107.7800,,,,,,,,,,-10.226,down
+2026-11-30,FER,na,Industrials,0,61.0700,,,,,,,,,,-2.681,down
+2026-11-30,FIX,positive,Industrials,1,1153.0200,,,,,,,,,,3.871,
+2026-11-30,UAL,turnaround,Industrials,1,106.7900,,,,,,,,,,-32.231,down
+2026-11-30,ESLT,mixed,Industrials,1,700.1500,,,,,,,,,,4.748,up
+2026-11-30,AXON,mixed,Industrials,1,366.4600,,,,,,,,,,-7.828,down
+2026-11-30,CPRT,mixed,Industrials,1,31.9500,,,,,,,,,,-4.335,down
+2026-11-30,RYAAY,na,Industrials,1,55.5700,,,,,,,,,,-7.442,down
+2026-11-30,EME,mixed,Industrials,1,651.1500,,,,,,,,,,6.335,up
+2026-11-30,AER,post_growth,Industrials,0,173.3800,,,,,,,,,,18.014,up
+2026-11-30,EXPD,post_growth,Industrials,0,199.1500,,,,,,,,,,18.083,up
+2026-11-30,ATI,positive,Industrials,1,186.1600,,,,,,,,,,2.090,
+2026-11-30,LUV,positive,Industrials,1,46.5100,,,,,,,,,,-18.795,down
+2026-11-30,ARXS,mixed,Industrials,1,52.8000,,,,,,,,,,7.985,up
+2026-11-30,XYL,mixed,Industrials,1,95.8300,,,,,,,,,,-4.121,down
+2026-11-30,JBHT,mixed,Industrials,1,232.3500,,,,,,,,,,-7.355,down
+2026-11-30,XPO,mixed,Industrials,1,182.9700,,,,,,,,,,6.575,up
+2026-11-30,CNH,turnaround,Industrials,1,12.4200,,,,,,,,,,4.134,
+2026-11-30,APG,na,Industrials,1,45.8100,,,,,,,,,,10.163,up
+2026-11-30,GFL,na,Industrials,1,42.5700,,,,,,,,,,-1.687,down
+2026-11-30,FDXF,mixed,Industrials,1,125.7100,,,,,,,,,,14.986,up
+2026-11-30,SNA,mixed,Industrials,0,358.6900,,,,,,,,,,-3.459,down
+2026-11-30,NVT,positive,Industrials,1,112.7000,,,,,,,,,,4.892,up
+2026-11-30,FTAI,mixed,Industrials,1,171.7200,,,,,,,,,,-2.636,down
+2026-11-30,SWK,post_growth,Industrials,1,110.1300,,,,,,,,,,8.123,up
+2026-11-30,CLH,post_growth,Industrials,0,295.2100,,,,,,,,,,7.583,up
+2026-11-30,ARMK,boring,Industrials,0,58.0900,,,,,,,,,,-2.146,down
+2026-11-30,WCC,mixed,Industrials,1,310.5100,,,,,,,,,,9.123,up
+2026-11-30,LTM,turnaround,Industrials,1,49.9200,,,,,,,,,,-1.687,down
+2026-11-30,TXT,value_trap,Industrials,0,83.1300,,,,,,,,,,-9.818,down
+2026-11-30,EMBJ,na,Industrials,1,19.1000,,,,,,,,,,-7.961,down
+2026-11-30,PAC,na,Industrials,0,226.6400,,,,,,,,,,-18.014,down
+2026-11-30,GNRC,positive,Industrials,1,219.4800,,,,,,,,,,1.599,
+2026-11-30,MTZ,positive,Industrials,1,159.6300,,,,,,,,,,-2.145,down
+2026-11-30,WSO,mixed,Industrials,1,308.0400,,,,,,,,,,-5.647,down
+2026-11-30,CR,boring,Industrials,1,218.5100,,,,,,,,,,5.240,up
+2026-11-30,QXO,turnaround,Industrials,1,12.0100,,,,,,,,,,-39.022,down
+2026-11-30,HII,mixed,Industrials,1,304.3900,,,,,,,,,,6.514,up
+2026-11-30,LII,mixed,Industrials,1,349.1000,,,,,,,,,,-9.676,down
+2026-11-30,MLI,mixed,Industrials,1,54.1600,,,,,,,,,,-1.190,down
+2026-11-30,PNR,value_trap,Industrials,1,71.6200,,,,,,,,,,1.245,
+2026-11-30,GGG,mixed,Industrials,1,71.1900,,,,,,,,,,-1.658,down
+2026-11-30,MOG-A,boring,Industrials,1,341.1400,,,,,,,,,,12.921,up
+2026-11-30,ACM,mixed,Industrials,1,83.0700,,,,,,,,,,-2.284,down
+2026-11-30,INIO,mixed,Industrials,1,14.1400,,,,,,,,,,14.335,up
+2026-11-30,UHAL,mixed,Industrials,0,54.0900,,,,,,,,,,-7.143,down
+2026-11-30,KNX,positive,Industrials,1,63.5200,,,,,,,,,,3.278,
+2026-11-30,AYI,mixed,Industrials,0,314.7800,,,,,,,,,,-1.406,down
+2026-11-30,TTEK,boring,Industrials,0,36.8200,,,,,,,,,,-1.727,down
+2026-11-30,OC,value_trap,Industrials,1,120.8300,,,,,,,,,,-22.951,down
+2026-11-30,DRS,post_growth,Industrials,1,34.1600,,,,,,,,,,9.017,up
+2026-11-30,AEIS,positive,Industrials,1,218.6100,,,,,,,,,,10.389,up
+2026-11-30,AOS,mixed,Industrials,0,65.7700,,,,,,,,,,-7.806,down
+2026-11-30,WMS,turnaround,Industrials,1,119.4900,,,,,,,,,,-1.767,down
+2026-11-30,OSK,turnaround,Industrials,1,142.8400,,,,,,,,,,-17.602,down
+2026-11-30,STRL,positive,Industrials,1,281.8800,,,,,,,,,,8.627,up
+2026-11-30,AAL,na,Industrials,1,12.8500,,,,,,,,,,-1617.617,down
+2026-11-30,ASR,na,Industrials,0,271.3200,,,,,,,,,,-7.194,down
+2026-11-30,TFII,mixed,Industrials,1,93.7200,,,,,,,,,,-6.938,down
+2026-11-30,AWI,boring,Industrials,0,182.7600,,,,,,,,,,-1.301,down
+2026-11-30,IESC,boring,Industrials,1,191.2500,,,,,,,,,,10.847,up
+2026-11-30,MOD,turnaround,Industrials,1,143.1600,,,,,,,,,,-34.779,down
+2026-11-30,AGCO,mixed,Industrials,1,108.6000,,,,,,,,,,-2.072,down
+2026-11-30,TEX,turnaround,Industrials,1,60.8000,,,,,,,,,,-2.149,down
+2026-11-30,XMTR,positive,Industrials,1,114.6800,,,,,,,,,,18.748,up
+2026-11-30,AAON,positive,Industrials,1,79.8500,,,,,,,,,,21.516,up
+2026-11-30,BLDR,negative,Industrials,1,60.6300,,,,,,,,,,15.537,up
+2026-11-30,CMC,value_trap,Industrials,1,59.2700,,,,,,,,,,-5.524,down
+2026-11-30,CPA,turnaround,Industrials,1,151.4900,,,,,,,,,,-7.964,down
+2026-11-30,POWL,mixed,Industrials,1,164.5600,,,,,,,,,,12.734,up
+2026-11-30,BBUC,positive,Industrials,0,29.0800,,,,,,,,,,-49.375,down
+2026-11-30,MIDD,mixed,Industrials,0,134.0600,,,,,,,,,,5.084,up
+2026-11-30,FBIN,negative,Industrials,1,49.2500,,,,,,,,,,-1.929,down
+2026-11-30,KTOS,positive,Industrials,1,30.7000,,,,,,,,,,1.289,
+2026-11-30,HXL,positive,Industrials,1,76.2200,,,,,,,,,,-0.679,
+2026-11-30,FCN,boring,Industrials,1,208.9500,,,,,,,,,,5.376,up
+2026-11-30,FPS,positive,Industrials,1,20.7300,,,,,,,,,,19.940,up
+2026-11-30,MATX,post_growth,Industrials,0,188.2200,,,,,,,,,,18.337,up
+2026-11-30,GVA,boring,Industrials,1,124.5300,,,,,,,,,,9.198,up
+2026-11-30,LPX,turnaround,Industrials,1,78.5200,,,,,,,,,,3.639,
+2026-11-30,DLB,value_trap,Industrials,0,57.5500,,,,,,,,,,-5.421,down
+2026-11-30,TREX,mixed,Industrials,1,53.6300,,,,,,,,,,6.573,up
+2026-11-30,DPC,mixed,Industrials,1,35.5000,,,,,,,,,,55.752,up
+2026-11-30,GHC,post_growth,Industrials,0,1264.5900,,,,,,,,,,7.246,up
+2026-11-30,SYM,positive,Industrials,1,39.9900,,,,,,,,,,5.542,up
+2026-11-30,LSTR,positive,Industrials,1,154.9600,,,,,,,,,,-2.449,down
+2026-11-30,OMAB,na,Industrials,0,107.0200,,,,,,,,,,-12.012,down
+2026-11-30,BCO,mixed,Industrials,1,125.0400,,,,,,,,,,-2.329,down
+2026-11-30,ESAB,mixed,Industrials,1,81.9600,,,,,,,,,,-2.480,down
+2026-11-30,AVAV,turnaround,Industrials,1,100.2600,,,,,,,,,,0.485,
+2026-11-30,SNDR,positive,Industrials,0,28.8400,,,,,,,,,,-1.678,down
+2026-11-30,CAR,turnaround,Industrials,1,141.5000,,,,,,,,,,222.939,up
+2026-11-30,TPC,post_growth,Industrials,1,94.6800,,,,,,,,,,10.677,up
+2026-11-30,HRI,mixed,Industrials,1,147.3000,,,,,,,,,,15.873,up
+2026-11-30,HAFN,post_growth,Industrials,1,9.1100,,,,,,,,,,75.641,up
+2026-11-30,MDA,na,Industrials,1,29.7600,,,,,,,,,,8.216,up
+2026-11-30,RXO,na,Industrials,1,29.1500,,,,,,,,,,32.594,up
+2026-11-30,GFF,boring,Industrials,1,106.2300,,,,,,,,,,-2.356,down
+2026-11-30,ENS,boring,Industrials,1,132.7500,,,,,,,,,,-1.587,down
+2026-11-30,MRCY,positive,Industrials,1,77.0000,,,,,,,,,,15.074,up
+2026-11-30,GPGI,turnaround,Industrials,1,15.1500,,,,,,,,,,-7.902,down
+2026-11-30,MYRG,mixed,Industrials,1,279.5300,,,,,,,,,,9.438,up
+2026-11-30,KBR,value_trap,Industrials,1,34.1900,,,,,,,,,,1.570,
+2026-11-30,KRMN,positive,Industrials,1,32.4400,,,,,,,,,,12.028,up
+2026-11-30,ROAD,boring,Industrials,1,74.7500,,,,,,,,,,-19.728,down
+2026-11-30,EQPT,na,Industrials,1,16.7400,,,,,,,,,,33.324,up
+2026-11-30,ECG,mixed,Industrials,1,83.0600,,,,,,,,,,15.800,up
+2026-11-30,GEO,positive,Industrials,1,31.6100,,,,,,,,,,9.693,up
+2026-11-30,AGX,positive,Industrials,1,295.2800,,,,,,,,,,8.825,up
+2026-11-30,UNF,mixed,Industrials,1,224.0400,,,,,,,,,,5.552,up
+2026-11-30,KFY,boring,Industrials,0,72.5900,,,,,,,,,,-2.626,down
+2026-11-30,RHI,turnaround,Industrials,1,37.5500,,,,,,,,,,3.061,
+2026-11-30,MWA,mixed,Industrials,0,23.8300,,,,,,,,,,-1.632,down
+2026-11-30,ZIM,post_growth,Industrials,0,29.5300,,,,,,,,,,-42.857,down
+2026-11-30,BRC,boring,Industrials,0,75.8100,,,,,,,,,,5.419,up
+2026-11-30,PAM,post_growth,Industrials,1,64.9500,,,,,,,,,,15.322,up
+2026-11-30,REZI,value_trap,Industrials,1,22.2600,,,,,,,,,,-16.395,down
+2026-11-30,WSC,turnaround,Industrials,1,18.4500,,,,,,,,,,-0.325,
+2026-11-30,KAI,mixed,Industrials,1,282.8600,,,,,,,,,,-2.864,down
+2026-11-30,OTTR,negative,Industrials,0,78.0900,,,,,,,,,,-2.881,down
+2026-11-30,ECO,na,Industrials,1,83.3800,,,,,,,,,,83.757,up
+2026-11-30,MMS,turnaround,Industrials,1,60.8000,,,,,,,,,,-7.775,down
+2026-11-30,PRIM,turnaround,Industrials,1,59.3800,,,,,,,,,,3.337,
+2026-11-30,SKYW,mixed,Industrials,1,81.7700,,,,,,,,,,-3.526,down
+2026-11-30,ARCB,positive,Industrials,1,133.8800,,,,,,,,,,8.269,up
+2026-11-30,AERO,turnaround,Industrials,1,17.9000,,,,,,,,,,30.573,up
+2026-11-30,LGN,na,Industrials,1,35.8300,,,,,,,,,,46.873,up
+2026-11-30,SXI,boring,Industrials,1,221.2500,,,,,,,,,,4.706,up
+2026-11-30,CXW,positive,Industrials,1,30.5000,,,,,,,,,,6.245,up
+2026-11-30,ALGT,positive,Industrials,1,95.6500,,,,,,,,,,4.639,up
+2026-11-30,DAC,value_trap,Industrials,0,142.3300,,,,,,,,,,0.000,
+2026-11-30,NMM,post_growth,Industrials,0,85.0000,,,,,,,,,,10.283,up
+2026-11-30,DNOW,turnaround,Industrials,1,13.5400,,,,,,,,,,11.429,up
+2026-11-30,DXPE,boring,Industrials,1,155.7600,,,,,,,,,,5.212,up
+2026-11-30,TRN,negative,Industrials,1,30.7300,,,,,,,,,,1.124,
+2026-11-30,TIC,turnaround,Industrials,1,9.9800,,,,,,,,,,2.966,
+2026-11-30,MFP,mixed,Industrials,1,46.9000,,,,,,,,,,-1.512,down
+2026-11-30,PLD,mixed,Real Estate,0,126.6800,,,,,,,,,,21.750,up
+2026-11-30,PSA,turnaround,Real Estate,0,333.1500,,,,,,,,,,-18.436,down
+2026-11-30,DLR,post_growth,Real Estate,0,164.0800,,,,,,,,,,-1.787,
+2026-11-30,VTR,turnaround,Real Estate,0,87.5600,,,,,,,,,,-26.230,down
+2026-11-30,CCI,turnaround,Real Estate,0,85.0700,,,,,,,,,,9.307,up
+2026-11-30,VICI,turnaround,Real Estate,0,24.5900,,,,,,,,,,-20.408,down
+2026-11-30,BEKE,na,Real Estate,0,18.2000,,,,,,,,,,9.165,up
+2026-11-30,ESS,turnaround,Real Estate,0,278.0700,,,,,,,,,,-1.600,
+2026-11-30,JLL,positive,Real Estate,1,368.2100,,,,,,,,,,1.743,
+2026-11-30,INVH,post_growth,Real Estate,0,27.6000,,,,,,,,,,2.742,
+2026-11-30,WPC,boring,Real Estate,0,66.0000,,,,,,,,,,8.994,up
+2026-11-30,WY,mixed,Real Estate,0,20.8100,,,,,,,,,,-26.220,down
+2026-11-30,OHI,post_growth,Real Estate,0,46.8200,,,,,,,,,,34.872,up
+2026-11-30,SUI,turnaround,Real Estate,0,119.0100,,,,,,,,,,1.054,
+2026-11-30,NLY,value_trap,Real Estate,0,17.5600,,,,,,,,,,1.486,
+2026-11-30,AHR,positive,Real Estate,0,59.1500,,,,,,,,,,5.017,up
+2026-11-30,REG,turnaround,Real Estate,0,73.8700,,,,,,,,,,-8.049,down
+2026-11-30,CSGP,positive,Real Estate,1,33.3400,,,,,,,,,,3.574,
+2026-11-30,AMH,turnaround,Real Estate,0,32.7400,,,,,,,,,,-25.354,down
+2026-11-30,UDR,mixed,Real Estate,0,36.2300,,,,,,,,,,30.060,up
+2026-11-30,AGNC,value_trap,Real Estate,0,8.0100,,,,,,,,,,-1.626,
+2026-11-30,CUBE,boring,Real Estate,0,44.8300,,,,,,,,,,5.127,up
+2026-11-30,FRT,negative,Real Estate,0,112.7200,,,,,,,,,,-4.223,
+2026-11-30,RHP,boring,Real Estate,0,135.1700,,,,,,,,,,9.500,up
+2026-11-30,JAN,na,Real Estate,0,33.8300,,,,,,,,,,-23.893,down
+2026-11-30,COMP,post_growth,Real Estate,1,10.5300,,,,,,,,,,-5.162,down
+2026-11-30,REXR,mixed,Real Estate,0,36.4400,,,,,,,,,,-2681.422,down
+2026-11-30,ARE,loss,Real Estate,1,43.0800,,,,,,,,,,-251.187,down
+2026-11-30,FR,post_growth,Real Estate,0,55.0500,,,,,,,,,,0.888,
+2026-11-30,TRNO,boring,Real Estate,0,65.8200,,,,,,,,,,-6.980,down
+2026-11-30,STAG,mixed,Real Estate,0,37.2900,,,,,,,,,,10.313,up
+2026-11-30,RYN,turnaround,Real Estate,0,20.9500,,,,,,,,,,2.289,
+2026-11-30,OUT,mixed,Real Estate,0,32.3900,,,,,,,,,,8.280,up
+2026-11-30,SBRA,turnaround,Real Estate,0,21.0700,,,,,,,,,,-44.599,down
+2026-11-30,PECO,post_growth,Real Estate,0,40.6000,,,,,,,,,,3.571,
+2026-11-30,KRG,negative,Real Estate,0,25.0800,,,,,,,,,,-14.722,down
+2026-11-30,CUZ,turnaround,Real Estate,0,29.8400,,,,,,,,,,35.986,up
+2026-11-30,RITM,value_trap,Real Estate,1,8.6800,,,,,,,,,,1.344,
+2026-11-30,HHH,post_growth,Real Estate,0,78.4900,,,,,,,,,,58.432,up
+2026-11-30,APLE,mixed,Real Estate,0,19.6100,,,,,,,,,,17.778,up
+2026-11-30,COLD,negative,Real Estate,0,15.9600,,,,,,,,,,,
+2026-11-30,EPR,value_trap,Real Estate,0,59.3500,,,,,,,,,,10.154,up
+2026-11-30,STWD,turnaround,Real Estate,0,11.3900,,,,,,,,,,-5.443,down
+2026-11-30,KRC,turnaround,Real Estate,0,34.6600,,,,,,,,,,-62.857,down
+2026-11-30,CURB,turnaround,Real Estate,0,28.7800,,,,,,,,,,33.333,up
+2026-11-30,IRT,negative,Real Estate,0,14.7800,,,,,,,,,,-44.363,down
+2026-11-30,BNL,mixed,Real Estate,0,18.0800,,,,,,,,,,-5.149,down
+2026-11-30,PK,turnaround,Real Estate,0,15.8400,,,,,,,,,,-34.906,down
+2026-11-30,VTMX,value_trap,Real Estate,0,34.0600,,,,,,,,,,4.828,up
+2026-11-30,NHI,na,Real Estate,0,61.8700,,,,,,,,,,236.158,up
+2026-11-30,DRH,post_growth,Real Estate,0,14.2300,,,,,,,,,,8.352,up
+2026-11-30,IHS,value_trap,Real Estate,0,8.4400,,,,,,,,,,,
+2026-11-30,AKR,post_growth,Real Estate,0,20.5400,,,,,,,,,,3.448,
+2026-11-30,UE,mixed,Real Estate,0,20.7800,,,,,,,,,,-8.280,down
+2026-11-30,DX,positive,Real Estate,0,10.0100,,,,,,,,,,1.061,
+2026-11-30,FCPT,boring,Real Estate,0,23.0100,,,,,,,,,,-6.390,down
+2026-11-30,NTST,positive,Real Estate,0,19.3200,,,,,,,,,,-4.228,
+2026-11-30,LTC,post_growth,Real Estate,0,42.5100,,,,,,,,,,297.427,up
+2026-11-30,SHO,na,Real Estate,0,12.7900,,,,,,,,,,63.096,up
+2026-11-30,XHR,na,Real Estate,0,21.7900,,,,,,,,,,-92.000,down
+2026-11-30,AAPL,mixed,Technology,0,354.0000,,,,,,,,,,-1.291,down
+2026-11-30,NVDA,positive,Technology,1,152.5500,,,,,,,,,,4.068,
+2026-11-30,AVGO,positive,Technology,1,324.3000,,,,,,,,,,0.261,down
+2026-11-30,MU,mixed,Technology,1,690.4600,,,,,,,,,,11.895,up
+2026-11-30,AMD,positive,Technology,1,427.7800,,,,,,,,,,6.919,
+2026-11-30,ASML,na,Technology,1,1316.1300,,,,,,,,,,8.331,up
+2026-11-30,PLTR,positive,Technology,1,168.3900,,,,,,,,,,6.360,
+2026-11-30,INTC,mixed,Technology,1,59.2000,,,,,,,,,,-1.780,down
+2026-11-30,SAP,na,Technology,0,207.1400,,,,,,,,,,-1.857,down
+2026-11-30,DELL,post_growth,Technology,1,328.4000,,,,,,,,,,58.324,up
+2026-11-30,APH,positive,Technology,1,79.2800,,,,,,,,,,6.497,
+2026-11-30,QCOM,turnaround,Technology,1,170.7300,,,,,,,,,,-5.499,down
+2026-11-30,SHOP,mixed,Technology,1,136.8600,,,,,,,,,,-0.030,down
+2026-11-30,SONY,na,Technology,0,27.8100,,,,,,,,,,10.699,up
+2026-11-30,CRM,value_trap,Technology,1,193.5600,,,,,,,,,,1.139,
+2026-11-30,ACN,mixed,Technology,1,238.3500,,,,,,,,,,0.266,down
+2026-11-30,UBER,na,Technology,0,65.8400,,,,,,,,,,-19.922,down
+2026-11-30,MRVL,mixed,Technology,1,144.9300,,,,,,,,,,0.498,down
+2026-11-30,STX,positive,Technology,1,563.5900,,,,,,,,,,12.193,up
+2026-11-30,WDC,positive,Technology,1,321.6300,,,,,,,,,,22.876,up
+2026-11-30,SNOW,positive,Technology,1,291.2100,,,,,,,,,,14.943,up
+2026-11-30,NOW,boring,Technology,1,90.6800,,,,,,,,,,-2.802,down
+2026-11-30,ASX,na,Technology,1,33.2700,,,,,,,,,,11.410,up
+2026-11-30,INTU,value_trap,Technology,1,270.5400,,,,,,,,,,-3.862,down
+2026-11-30,MPWR,positive,Technology,1,1315.8500,,,,,,,,,,6.761,
+2026-11-30,DDOG,boring,Technology,1,170.8600,,,,,,,,,,8.547,up
+2026-11-30,HPE,boring,Technology,1,44.6500,,,,,,,,,,28.284,up
+2026-11-30,INFY,mixed,Technology,1,12.9500,,,,,,,,,,-0.396,down
+2026-11-30,LITE,positive,Technology,1,550.7400,,,,,,,,,,15.695,up
+2026-11-30,KEYS,boring,Technology,1,287.3000,,,,,,,,,,11.581,up
+2026-11-30,COHR,positive,Technology,1,242.6400,,,,,,,,,,10.277,up
+2026-11-30,XYZ,positive,Technology,1,77.0400,,,,,,,,,,2.570,
+2026-11-30,PAYX,mixed,Technology,1,115.3000,,,,,,,,,,-0.343,down
+2026-11-30,UI,mixed,Technology,1,672.8500,,,,,,,,,,18.388,up
+2026-11-30,CIEN,positive,Technology,1,276.4100,,,,,,,,,,9.473,up
+2026-11-30,ALAB,positive,Technology,1,219.2500,,,,,,,,,,8.473,up
+2026-11-30,OKTA,boring,Technology,1,216.2000,,,,,,,,,,0.012,down
+2026-11-30,STM,positive,Technology,1,41.6700,,,,,,,,,,2.246,
+2026-11-30,TER,positive,Technology,1,236.6000,,,,,,,,,,3.795,
+2026-11-30,TEAM,negative,Technology,1,144.9800,,,,,,,,,,1.040,
+2026-11-30,P,mixed,Technology,1,106.1500,,,,,,,,,,20.617,up
+2026-11-30,UMC,na,Technology,1,13.8000,,,,,,,,,,23.567,up
+2026-11-30,MCHP,mixed,Technology,1,61.9400,,,,,,,,,,-0.403,down
+2026-11-30,ERIC,na,Technology,1,10.3300,,,,,,,,,,10.366,up
+2026-11-30,NTAP,boring,Technology,1,169.2000,,,,,,,,,,11.091,up
+2026-11-30,FISV,value_trap,Technology,1,58.5900,,,,,,,,,,0.171,down
+2026-11-30,VRSN,mixed,Technology,0,323.2600,,,,,,,,,,-0.339,down
+2026-11-30,CTSH,mixed,Technology,1,63.3900,,,,,,,,,,0.489,down
+2026-11-30,BSP,mixed,Technology,1,43.1100,,,,,,,,,,8.098,up
+2026-11-30,FLEX,positive,Technology,1,75.2700,,,,,,,,,,6.689,
+2026-11-30,CLS,positive,Technology,1,220.3500,,,,,,,,,,3.160,
+2026-11-30,HPQ,value_trap,Technology,1,30.6600,,,,,,,,,,2.410,
+2026-11-30,RBRK,na,Technology,1,116.7300,,,,,,,,,,0.247,down
+2026-11-30,Q,mixed,Technology,1,114.6100,,,,,,,,,,10.722,up
+2026-11-30,IOT,boring,Technology,1,40.4800,,,,,,,,,,8.204,up
+2026-11-30,U,positive,Technology,1,51.3200,,,,,,,,,,23.340,up
+2026-11-30,CRDO,positive,Technology,1,120.4300,,,,,,,,,,2.571,
+2026-11-30,ENTG,positive,Technology,1,146.3300,,,,,,,,,,11.844,up
+2026-11-30,BR,mixed,Technology,0,184.7000,,,,,,,,,,0.465,down
+2026-11-30,SWKS,mixed,Technology,1,85.1200,,,,,,,,,,14.698,up
+2026-11-30,SNX,mixed,Technology,1,229.4200,,,,,,,,,,12.042,up
+2026-11-30,CHKP,mixed,Technology,1,169.0600,,,,,,,,,,-1.282,down
+2026-11-30,MTSI,mixed,Technology,1,223.8500,,,,,,,,,,15.596,up
+2026-11-30,KSPI,na,Technology,1,89.7400,,,,,,,,,,-8.375,down
+2026-11-30,GIB,na,Technology,0,82.5000,,,,,,,,,,-8.653,down
+2026-11-30,TYL,boring,Technology,1,415.1900,,,,,,,,,,-0.026,down
+2026-11-30,LSCC,positive,Technology,1,114.4100,,,,,,,,,,18.022,up
+2026-11-30,LDOS,value_trap,Technology,1,130.7600,,,,,,,,,,2.294,
+2026-11-30,SMCI,post_growth,Technology,1,23.7800,,,,,,,,,,51.293,up
+2026-11-30,TSEM,positive,Technology,1,133.6900,,,,,,,,,,5.479,
+2026-11-30,FICO,mixed,Technology,1,707.1900,,,,,,,,,,-16.547,down
+2026-11-30,FROG,boring,Technology,1,116.8900,,,,,,,,,,17.778,up
+2026-11-30,FIS,value_trap,Technology,1,27.6000,,,,,,,,,,-5.398,down
+2026-11-30,SAIL,boring,Technology,1,23.9100,,,,,,,,,,0.557,down
+2026-11-30,AKAM,value_trap,Technology,1,94.1000,,,,,,,,,,-2.235,down
+2026-11-30,MKSI,positive,Technology,1,198.4500,,,,,,,,,,12.918,up
+2026-11-30,SITM,positive,Technology,1,440.9500,,,,,,,,,,14.147,up
+2026-11-30,DT,boring,Technology,1,46.4100,,,,,,,,,,-4.294,down
+2026-11-30,BSY,boring,Technology,1,41.8700,,,,,,,,,,0.343,down
+2026-11-30,TRMB,boring,Technology,1,54.8700,,,,,,,,,,0.028,down
+2026-11-30,GRAB,mixed,Technology,1,2.8600,,,,,,,,,,-10.760,down
+2026-11-30,WSE,boring,Technology,1,11.7300,,,,,,,,,,-1.866,down
+2026-11-30,PAYC,boring,Technology,1,239.5100,,,,,,,,,,8.156,up
+2026-11-30,VSAT,loss,Technology,1,73.8200,,,,,,,,,,-551.415,down
+2026-11-30,LFUS,mixed,Technology,1,386.0000,,,,,,,,,,9.061,up
+2026-11-30,SMTC,positive,Technology,1,102.6600,,,,,,,,,,7.636,
+2026-11-30,ONTO,positive,Technology,1,189.4600,,,,,,,,,,4.781,
+2026-11-30,FIG,boring,Technology,1,17.0700,,,,,,,,,,17.709,up
+2026-11-30,DOCN,turnaround,Technology,1,76.9300,,,,,,,,,,12.317,up
+2026-11-30,PAYP,na,Technology,1,13.3800,,,,,,,,,,-2.887,down
+2026-11-30,ARW,mixed,Technology,1,178.8900,,,,,,,,,,9.842,up
+2026-11-30,S,positive,Technology,1,25.8900,,,,,,,,,,-0.629,down
+2026-11-30,AMKR,mixed,Technology,1,35.6000,,,,,,,,,,-2.025,down
+2026-11-30,ZETA,boring,Technology,1,34.3500,,,,,,,,,,18.942,up
+2026-11-30,SANM,value_trap,Technology,1,151.4500,,,,,,,,,,20.724,up
+2026-11-30,DSGX,turnaround,Technology,0,91.3000,,,,,,,,,,-0.573,down
+2026-11-30,GTLB,turnaround,Technology,1,46.2200,,,,,,,,,,6.609,
+2026-11-30,G,mixed,Technology,1,45.2400,,,,,,,,,,0.523,down
+2026-11-30,RAL,boring,Technology,1,68.1000,,,,,,,,,,10.057,up
+2026-11-30,NAVN,turnaround,Technology,1,28.9300,,,,,,,,,,3.489,
+2026-11-30,VIAV,mixed,Technology,1,30.4400,,,,,,,,,,23.669,up
+2026-11-30,SLAB,positive,Technology,0,222.1900,,,,,,,,,,9.516,up
+2026-11-30,APPF,boring,Technology,1,208.9400,,,,,,,,,,-0.735,down
+2026-11-30,TTMI,positive,Technology,1,67.0300,,,,,,,,,,2.186,
+2026-11-30,IDCC,negative,Technology,1,260.5800,,,,,,,,,,3.808,
+2026-11-30,LYFT,na,Technology,1,17.4200,,,,,,,,,,-36.875,down
+2026-11-30,VICR,mixed,Technology,1,138.3500,,,,,,,,,,20.611,up
+2026-11-30,AVT,post_growth,Technology,1,77.6200,,,,,,,,,,57.972,up
+2026-11-30,FORM,mixed,Technology,1,80.5700,,,,,,,,,,10.769,up
+2026-11-30,BOX,mixed,Technology,0,44.1600,,,,,,,,,,-5.659,down
+2026-11-30,OCTV,mixed,Technology,1,21.8500,,,,,,,,,,-2.349,down
+2026-11-30,CRUS,negative,Technology,1,116.6200,,,,,,,,,,-7.159,down
+2026-11-30,OTEX,value_trap,Technology,1,23.8600,,,,,,,,,,0.950,
+2026-11-30,PSN,turnaround,Technology,1,54.2100,,,,,,,,,,1.104,
+2026-11-30,VRNS,na,Technology,1,49.5400,,,,,,,,,,57.630,up
+2026-11-30,SIMO,positive,Technology,1,165.4700,,,,,,,,,,22.393,up
+2026-11-30,BB,boring,Technology,1,9.5500,,,,,,,,,,9.089,up
+2026-11-30,ALGM,positive,Technology,1,29.1600,,,,,,,,,,1.700,
+2026-11-30,BILL,boring,Technology,1,62.0500,,,,,,,,,,10.026,up
+2026-11-30,BRZE,positive,Technology,0,46.5500,,,,,,,,,,1.522,
+2026-11-30,NICE,value_trap,Technology,1,89.6100,,,,,,,,,,0.463,down
+2026-11-30,TENB,boring,Technology,1,48.8900,,,,,,,,,,9.781,up
+2026-11-30,ACIW,boring,Technology,1,50.8900,,,,,,,,,,-2.925,down
+2026-11-30,PEGA,mixed,Technology,1,29.3300,,,,,,,,,,-14.179,down
+2026-11-30,RELY,post_growth,Technology,1,22.4000,,,,,,,,,,2.257,
+2026-11-30,BMI,mixed,Technology,1,165.0300,,,,,,,,,,-0.967,down
+2026-11-30,CAMT,mixed,Technology,1,102.2900,,,,,,,,,,-0.353,down
+2026-11-30,SYNA,mixed,Technology,1,116.3800,,,,,,,,,,-2.285,down
+2026-11-30,DOX,value_trap,Technology,1,43.3700,,,,,,,,,,-32.887,down
+2026-11-30,NOVT,boring,Technology,1,117.4600,,,,,,,,,,-0.271,down
+2026-11-30,NSIT,mixed,Technology,1,150.2700,,,,,,,,,,9.002,up
+2026-11-30,MXL,na,Technology,1,47.1700,,,,,,,,,,13.829,up
+2026-11-30,QTWO,boring,Technology,1,68.9500,,,,,,,,,,-0.553,down
+2026-11-30,BDC,boring,Technology,1,101.5500,,,,,,,,,,-0.046,down
+2026-11-30,APPN,positive,Technology,1,54.9300,,,,,,,,,,13.810,up
+2026-11-30,VSH,turnaround,Technology,1,25.1800,,,,,,,,,,19.037,up
+2026-11-30,DIOD,positive,Technology,1,83.2800,,,,,,,,,,13.364,up
+2026-11-30,WK,mixed,Technology,1,68.1600,,,,,,,,,,-13.740,down
+2026-11-30,AVPT,post_growth,Technology,1,17.6700,,,,,,,,,,9.114,up
+2026-11-30,SRAD,na,Technology,1,12.4300,,,,,,,,,,-23.077,down
+2026-11-30,DLO,mixed,Technology,1,12.8100,,,,,,,,,,-1.755,down
+2026-11-30,KD,mixed,Technology,1,16.1600,,,,,,,,,,-0.587,down
+2026-11-30,FOUR,value_trap,Technology,1,44.6500,,,,,,,,,,-2.448,down
+2026-11-30,KLIC,post_growth,Technology,1,62.7800,,,,,,,,,,20.497,up
+2026-11-30,ACLS,turnaround,Technology,1,106.6900,,,,,,,,,,10.667,up
+2026-11-30,MNDY,boring,Technology,1,76.7600,,,,,,,,,,17.208,up
+2026-11-30,BELFB,mixed,Technology,1,222.7400,,,,,,,,,,10.890,up
+2026-11-30,FLYW,post_growth,Technology,1,23.3800,,,,,,,,,,26.824,up
+2026-11-30,ENPH,negative,Technology,1,21.8900,,,,,,,,,,-18.834,down
+2026-11-30,FSLY,na,Technology,1,17.7200,,,,,,,,,,18.025,up
+2026-11-30,WIX,turnaround,Technology,1,66.2100,,,,,,,,,,2.693,
+2026-11-30,KN,boring,Technology,1,32.9200,,,,,,,,,,-2.060,down
+2026-11-30,GDS,na,Technology,1,13.5400,,,,,,,,,,-3.282,down
+2026-11-30,GRND,turnaround,Technology,1,14.6500,,,,,,,,,,-51.667,down
+2026-11-30,BELFA,post_growth,Technology,1,176.7700,,,,,,,,,,25.061,up
+2026-11-30,EEFT,mixed,Technology,1,69.4200,,,,,,,,,,-1.620,down
+2026-11-30,PENG,mixed,Technology,1,41.9400,,,,,,,,,,35.946,up
+2026-11-30,PLUS,mixed,Technology,1,96.7900,,,,,,,,,,10.046,up
+2026-11-30,AXTI,turnaround,Technology,1,37.9600,,,,,,,,,,35.714,up
+2026-11-30,PAYO,mixed,Technology,0,7.2000,,,,,,,,,,23.265,up
+2026-11-30,VECO,mixed,Technology,1,40.0600,,,,,,,,,,-4.381,down
+2026-11-30,GCT,boring,Technology,1,67.3500,,,,,,,,,,22.010,up
+2026-11-30,PAGS,na,Technology,1,8.7300,,,,,,,,,,-3.155,down
+2026-11-30,NTCT,mixed,Technology,1,33.7100,,,,,,,,,,-0.182,down
+2026-11-30,BLKB,boring,Technology,1,52.2900,,,,,,,,,,0.000,down
+2026-11-30,DXC,value_trap,Technology,1,14.9900,,,,,,,,,,-9.177,down
+2026-11-30,LASR,mixed,Technology,1,38.7500,,,,,,,,,,46.412,up
+2026-11-30,AMPL,na,Technology,1,17.5000,,,,,,,,,,10.635,up
+2026-11-30,BULL,mixed,Technology,1,4.1100,,,,,,,,,,23.404,up
+2026-11-30,GLOB,value_trap,Technology,1,50.8100,,,,,,,,,,-1.321,down
+2026-11-30,ASAN,boring,Technology,1,9.5000,,,,,,,,,,0.024,down
+2026-11-30,DGII,boring,Technology,1,55.7400,,,,,,,,,,-1.852,down
+2026-11-30,SONO,turnaround,Technology,1,17.9300,,,,,,,,,,23.858,up
+2026-11-30,CNXC,value_trap,Technology,1,33.5900,,,,,,,,,,-1.302,down
+2026-11-30,NEE,boring,Utilities,0,85.0000,,,,,,,,,,-0.665,down
+2026-11-30,CEG,mixed,Utilities,1,239.7000,,,,,,,,,,3.548,up
+2026-11-30,SRE,mixed,Utilities,0,78.8600,,,,,,,,,,1.904,up
+2026-11-30,ETR,positive,Utilities,0,107.9000,,,,,,,,,,0.163,
+2026-11-30,VST,na,Utilities,1,126.8700,,,,,,,,,,-3.138,down
+2026-11-30,PCG,boring,Utilities,0,14.3200,,,,,,,,,,-0.276,down
+2026-11-30,ES,value_trap,Utilities,0,72.3000,,,,,,,,,,0.223,
+2026-11-30,EIX,value_trap,Utilities,0,62.7900,,,,,,,,,,-0.226,
+2026-11-30,EVRG,post_growth,Utilities,0,87.0200,,,,,,,,,,3.667,up
+2026-11-30,SBS,na,Utilities,1,5.4100,,,,,,,,,,-1.834,down
+2026-11-30,TLN,positive,Utilities,1,372.4000,,,,,,,,,,7.375,up
+2026-11-30,EMA,na,Utilities,0,50.9800,,,,,,,,,,-3.607,down
+2026-11-30,KEP,na,Utilities,1,9.8500,,,,,,,,,,-26.351,down
+2026-11-30,PNW,mixed,Utilities,0,103.2000,,,,,,,,,,8.433,up
+2026-11-30,HZN,mixed,Utilities,0,79.8400,,,,,,,,,,-3.488,down
+2026-11-30,AES,value_trap,Utilities,0,15.0300,,,,,,,,,,,
+2026-11-30,OGE,mixed,Utilities,0,50.8800,,,,,,,,,,6.120,up
+2026-11-30,ENLT,positive,Utilities,1,65.9400,,,,,,,,,,70.690,up
+2026-11-30,ELPC,na,Utilities,1,11.8000,,,,,,,,,,119.383,up
+2026-11-30,UGI,mixed,Utilities,0,33.7800,,,,,,,,,,-5.041,down
+2026-11-30,TXNM,positive,Utilities,0,58.9400,,,,,,,,,,-2.705,down
+2026-11-30,SWX,positive,Utilities,0,88.6500,,,,,,,,,,-0.011,
+2026-11-30,CIG,na,Utilities,1,2.0300,,,,,,,,,,3.333,up
+2026-11-30,NJR,turnaround,Utilities,0,55.0000,,,,,,,,,,-2.514,down
+2026-11-30,MWH,mixed,Utilities,1,27.6000,,,,,,,,,,-15.125,down
+2026-11-30,POR,boring,Utilities,0,45.9900,,,,,,,,,,-3.841,down
+2026-11-30,ORA,post_growth,Utilities,1,85.5300,,,,,,,,,,8.370,up
+2026-11-30,OGS,post_growth,Utilities,0,81.5500,,,,,,,,,,1.263,
+2026-11-30,SR,positive,Utilities,0,85.3200,,,,,,,,,,-5.186,down
+2026-11-30,AQN,mixed,Utilities,0,5.7200,,,,,,,,,,1.886,up
+2026-11-30,TAC,na,Utilities,1,13.2700,,,,,,,,,,53.333,up
+2026-11-30,MDU,mixed,Utilities,0,19.0400,,,,,,,,,,-0.757,down
+2026-11-30,CWEN,loss,Utilities,1,31.1900,,,,,,,,,,-1728.944,down
+2026-11-30,AWR,mixed,Utilities,0,89.0800,,,,,,,,,,-0.543,down
+2026-11-30,CWT,post_growth,Utilities,0,50.1800,,,,,,,,,,0.511,
+2026-11-30,MGEE,post_growth,Utilities,0,79.9700,,,,,,,,,,5.347,up
+2026-11-30,HTO,negative,Utilities,0,59.3700,,,,,,,,,,6.560,up
+2026-11-30,RNW,na,Utilities,0,6.9200,,,,,,,,,,32.201,up
+2026-11-30,CTRI,positive,Utilities,1,21.7600,,,,,,,,,,20.436,up
