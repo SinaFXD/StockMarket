@@ -1682,7 +1682,7 @@ cohort,ticker,type,sector,vol_ok,entry,r20,spy20,etf20,r40,spy40,etf40,r60,spy60
 2026-10-26,TRLV,mixed,Healthcare,1,10.8200,,,,,,,,,,-957.779,down
 2026-10-26,INSP,turnaround,Healthcare,1,71.0100,,,,,,,,,,39.500,up
 2026-10-26,ZYME,turnaround,Healthcare,1,28.3700,-1.198,-5.629,0.078,,,,,,,-9.967,down
-2026-10-26,BCRX,boring,Healthcare,1,7.8800,,,,,,,,,,13.636,up
+2026-10-26,BCRX,boring,Healthcare,1,7.8800,-5.711,-5.629,0.078,,,,,,,13.636,up
 2026-10-26,CAT,mixed,Industrials,1,692.1300,-20.963,-5.629,-2.689,,,,,,,10.541,up
 2026-10-26,RTX,mixed,Industrials,0,197.4800,-1.372,-5.629,-2.689,,,,,,,6.598,up
 2026-10-26,GEV,na,Industrials,1,855.1200,-11.508,-5.629,-2.689,,,,,,,-1.018,down
@@ -2740,7 +2740,7 @@ cohort,ticker,type,sector,vol_ok,entry,r20,spy20,etf20,r40,spy40,etf40,r60,spy60
 2026-11-02,AUPH,turnaround,Healthcare,1,16.1400,,,,,,,,,,2.105,
 2026-11-02,TRLV,mixed,Healthcare,1,11.1000,,,,,,,,,,-957.779,down
 2026-11-02,NEO,positive,Healthcare,1,16.4900,4.488,-1.735,-2.064,,,,,,,11.640,up
-2026-11-02,BCRX,boring,Healthcare,1,8.2500,,,,,,,,,,13.636,up
+2026-11-02,BCRX,boring,Healthcare,1,8.2500,-9.333,-1.735,-2.064,,,,,,,13.636,up
 2026-11-02,ZYME,turnaround,Healthcare,1,28.9900,2.277,-1.735,-2.064,,,,,,,-11.846,down
 2026-11-02,VCEL,positive,Healthcare,1,40.5100,49.371,-1.735,-2.064,,,,,,,14.159,up
 2026-11-02,CAT,mixed,Industrials,1,613.6200,-3.848,-1.735,0.183,,,,,,,11.220,up
