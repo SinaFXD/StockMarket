@@ -1,4 +1,4 @@
-{"key":"fred/BAMLC0A2CAA","source":"FRED","id":"BAMLC0A2CAA","label":"AA corporate OAS","block":"money_markets","url":"https://fred.stlouisfed.org/series/BAMLC0A2CAA","title":"ICE BofA AA US Corporate Index Option-Adjusted Spread","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-03 09:28:41-06","fetched_at":"2026-12-03T21:39:36Z","columns":["date","value"],"observations":[
+{"key":"fred/BAMLC0A2CAA","source":"FRED","id":"BAMLC0A2CAA","label":"AA corporate OAS","block":"money_markets","url":"https://fred.stlouisfed.org/series/BAMLC0A2CAA","title":"ICE BofA AA US Corporate Index Option-Adjusted Spread","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-03 09:28:41-06","fetched_at":"2026-12-04T11:08:12Z","columns":["date","value"],"observations":[
 ["2023-12-04",0.54],
 ["2023-12-05",0.55],
 ["2023-12-06",0.56],
