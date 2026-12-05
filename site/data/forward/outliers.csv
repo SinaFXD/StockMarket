@@ -57,7 +57,7 @@ cohort,ticker,type,sector,vol_ok,entry,r20,spy20,etf20,r40,spy40,etf40,r60,spy60
 2026-10-21,NGVT,boring,Basic Materials,1,70.6900,-16.141,-5.548,-1.676,,,,,,,4.727,up
 2026-10-21,EXK,turnaround,Basic Materials,1,8.3100,-14.200,-5.548,-1.676,,,,,,,-31.864,down
 2026-10-21,AMR,mixed,Basic Materials,1,159.8700,,,,,,,,,,-136.677,down
-2026-10-21,WS,mixed,Basic Materials,1,40.8300,,,,,,,,,,50.980,up
+2026-10-21,WS,mixed,Basic Materials,1,40.8300,-6.221,-5.548,-1.676,,,,,,,50.980,up
 2026-10-21,GOOGL,post_growth,Communication Services,1,334.7600,-15.629,-5.548,-3.111,,,,,,,11.293,up
 2026-10-21,GOOG,na,Communication Services,1,330.9500,-15.637,-5.548,-3.111,,,,,,,24.495,up
 2026-10-21,META,boring,Communication Services,1,697.5200,-11.633,-5.548,-3.111,,,,,,,-8.050,down
@@ -1115,7 +1115,7 @@ cohort,ticker,type,sector,vol_ok,entry,r20,spy20,etf20,r40,spy40,etf40,r60,spy60
 2026-10-26,IOSP,turnaround,Basic Materials,0,99.1800,,,,,,,,,,2.358,
 2026-10-26,NGVT,boring,Basic Materials,0,71.0300,-19.597,-5.629,-2.880,,,,,,,4.727,up
 2026-10-26,EXK,turnaround,Basic Materials,1,7.4900,-18.158,-5.629,-2.880,,,,,,,-31.864,down
-2026-10-26,WS,mixed,Basic Materials,1,42.2300,,,,,,,,,,50.980,up
+2026-10-26,WS,mixed,Basic Materials,1,42.2300,-12.763,-5.629,-2.880,,,,,,,50.980,up
 2026-10-26,AMR,na,Basic Materials,1,159.0300,,,,,,,,,,-79.080,down
 2026-10-26,META,boring,Communication Services,1,630.5600,-5.227,-5.629,-0.241,,,,,,,-11.635,down
 2026-10-26,NFLX,post_growth,Communication Services,1,63.9000,-9.077,-5.629,-0.241,,,,,,,0.039,
@@ -2167,7 +2167,7 @@ cohort,ticker,type,sector,vol_ok,entry,r20,spy20,etf20,r40,spy40,etf40,r60,spy60
 2026-11-02,NGVT,boring,Basic Materials,0,73.7100,-19.414,-1.735,-3.671,,,,,,,4.727,up
 2026-11-02,ALM,na,Basic Materials,1,8.7100,-6.085,-1.735,-3.671,,,,,,,83.942,up
 2026-11-02,IOSP,turnaround,Basic Materials,0,99.5500,,,,,,,,,,2.358,
-2026-11-02,WS,mixed,Basic Materials,1,41.8100,,,,,,,,,,50.980,up
+2026-11-02,WS,mixed,Basic Materials,1,41.8100,-4.951,-1.735,-3.671,,,,,,,50.980,up
 2026-11-02,EXK,turnaround,Basic Materials,1,7.2300,-4.703,-1.735,-3.671,,,,,,,-31.094,down
 2026-11-02,GOOGL,post_growth,Communication Services,1,278.9900,7.524,-1.735,10.602,,,,,,,-4.249,
 2026-11-02,GOOG,na,Communication Services,1,278.0400,6.675,-1.735,10.602,,,,,,,27.373,up

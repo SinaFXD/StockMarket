@@ -1,4 +1,4 @@
-{"key":"fred/PAYEMS","source":"FRED","id":"PAYEMS","label":"Nonfarm payrolls","block":"confirmers","url":"https://fred.stlouisfed.org/series/PAYEMS","title":"All Employees, Total Nonfarm","units":"Thousands of Persons","units_short":"Thous. of Persons","frequency":"monthly","seasonal_adjustment":"SA","source_updated":"2026-11-06 09:43:20-06","fetched_at":"2026-12-04T11:08:12Z","columns":["date","value"],"observations":[
+{"key":"fred/PAYEMS","source":"FRED","id":"PAYEMS","label":"Nonfarm payrolls","block":"confirmers","url":"https://fred.stlouisfed.org/series/PAYEMS","title":"All Employees, Total Nonfarm","units":"Thousands of Persons","units_short":"Thous. of Persons","frequency":"monthly","seasonal_adjustment":"SA","source_updated":"2026-12-04 07:50:38-06","fetched_at":"2026-12-05T03:42:45Z","columns":["date","value"],"observations":[
 ["1939-01-01",29923],
 ["1939-02-01",30100],
 ["1939-03-01",30280],
@@ -1051,6 +1051,7 @@
 ["2026-06-01",158892],
 ["2026-07-01",158882],
 ["2026-08-01",159068],
-["2026-09-01",159128],
-["2026-10-01",159293]
+["2026-09-01",159071],
+["2026-10-01",159215],
+["2026-11-01",159209]
 ]}
