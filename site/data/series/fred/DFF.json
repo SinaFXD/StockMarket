@@ -1,4 +1,4 @@
-{"key":"fred/DFF","source":"FRED","id":"DFF","label":"Fed funds effective rate (daily)","block":"money_markets","url":"https://fred.stlouisfed.org/series/DFF","title":"Federal Funds Effective Rate","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-04 15:16:41-06","fetched_at":"2026-12-07T03:40:12Z","columns":["date","value"],"observations":[
+{"key":"fred/DFF","source":"FRED","id":"DFF","label":"Fed funds effective rate (daily)","block":"money_markets","url":"https://fred.stlouisfed.org/series/DFF","title":"Federal Funds Effective Rate","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-07 15:16:31-06","fetched_at":"2026-12-08T07:47:23Z","columns":["date","value"],"observations":[
 ["1954-07-01",1.13],
 ["1954-07-02",1.25],
 ["1954-07-03",1.25],
@@ -26452,5 +26452,6 @@
 ["2026-11-30",3.89],
 ["2026-12-01",3.89],
 ["2026-12-02",3.89],
-["2026-12-03",3.89]
+["2026-12-03",3.89],
+["2026-12-04",3.89]
 ]}

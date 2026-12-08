@@ -1,4 +1,4 @@
-{"key":"fred/T10Y3M","source":"FRED","id":"T10Y3M","label":"Yield curve 10y-3m","block":"money_markets","url":"https://fred.stlouisfed.org/series/T10Y3M","title":"10-Year Treasury Constant Maturity Minus 3-Month Treasury Constant Maturity","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-04 16:02:32-06","fetched_at":"2026-12-07T03:40:12Z","columns":["date","value"],"observations":[
+{"key":"fred/T10Y3M","source":"FRED","id":"T10Y3M","label":"Yield curve 10y-3m","block":"money_markets","url":"https://fred.stlouisfed.org/series/T10Y3M","title":"10-Year Treasury Constant Maturity Minus 3-Month Treasury Constant Maturity","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-07 16:02:49-06","fetched_at":"2026-12-08T07:47:23Z","columns":["date","value"],"observations":[
 ["1982-01-04",2.32],
 ["1982-01-05",2.24],
 ["1982-01-06",2.43],
@@ -11231,5 +11231,6 @@
 ["2026-12-01",0.74],
 ["2026-12-02",0.74],
 ["2026-12-03",0.74],
-["2026-12-04",0.67]
+["2026-12-04",0.67],
+["2026-12-07",0.64]
 ]}
