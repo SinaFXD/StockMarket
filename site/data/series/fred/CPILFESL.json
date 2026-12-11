@@ -1,4 +1,4 @@
-{"key":"fred/CPILFESL","source":"FRED","id":"CPILFESL","label":"US CPI (core)","block":"money_markets","url":"https://fred.stlouisfed.org/series/CPILFESL","title":"Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average","units":"Index 1982-1984=100","units_short":"Index 1982-1984=100","frequency":"monthly","seasonal_adjustment":"SA","source_updated":"2026-11-10 08:13:38-06","fetched_at":"2026-12-10T10:33:29Z","columns":["date","value"],"observations":[
+{"key":"fred/CPILFESL","source":"FRED","id":"CPILFESL","label":"US CPI (core)","block":"money_markets","url":"https://fred.stlouisfed.org/series/CPILFESL","title":"Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average","units":"Index 1982-1984=100","units_short":"Index 1982-1984=100","frequency":"monthly","seasonal_adjustment":"SA","source_updated":"2026-12-10 08:04:16-06","fetched_at":"2026-12-11T11:38:57Z","columns":["date","value"],"observations":[
 ["1957-01-01",28.5],
 ["1957-02-01",28.6],
 ["1957-03-01",28.7],
@@ -835,5 +835,6 @@
 ["2026-07-01",336.789],
 ["2026-08-01",337.765],
 ["2026-09-01",338.896],
-["2026-10-01",339.9]
+["2026-10-01",339.9],
+["2026-11-01",340.732]
 ]}

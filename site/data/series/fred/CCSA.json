@@ -1,4 +1,4 @@
-{"key":"fred/CCSA","source":"FRED","id":"CCSA","label":"Continuing jobless claims","block":"confirmers","url":"https://fred.stlouisfed.org/series/CCSA","title":"Continued Claims (Insured Unemployment)","units":"Number","units_short":"Number","frequency":"weekly","seasonal_adjustment":"SA","source_updated":"2026-12-03 09:07:30-06","fetched_at":"2026-12-10T10:33:29Z","columns":["date","value"],"observations":[
+{"key":"fred/CCSA","source":"FRED","id":"CCSA","label":"Continuing jobless claims","block":"confirmers","url":"https://fred.stlouisfed.org/series/CCSA","title":"Continued Claims (Insured Unemployment)","units":"Number","units_short":"Number","frequency":"weekly","seasonal_adjustment":"SA","source_updated":"2026-12-10 07:34:32-06","fetched_at":"2026-12-11T11:38:57Z","columns":["date","value"],"observations":[
 ["1967-01-07",1134000],
 ["1967-01-14",1119000],
 ["1967-01-21",1119000],
@@ -3123,5 +3123,6 @@
 ["2026-10-31",1693000],
 ["2026-11-07",1792000],
 ["2026-11-14",1686000],
-["2026-11-21",1730000]
+["2026-11-21",1712000.0],
+["2026-11-28",1661000.0]
 ]}

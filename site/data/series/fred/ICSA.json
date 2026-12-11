@@ -1,4 +1,4 @@
-{"key":"fred/ICSA","source":"FRED","id":"ICSA","label":"Initial jobless claims","block":"confirmers","url":"https://fred.stlouisfed.org/series/ICSA","title":"Initial Claims","units":"Number","units_short":"Number","frequency":"weekly","seasonal_adjustment":"SA","source_updated":"2026-12-03 09:07:29-06","fetched_at":"2026-12-10T10:33:29Z","columns":["date","value"],"observations":[
+{"key":"fred/ICSA","source":"FRED","id":"ICSA","label":"Initial jobless claims","block":"confirmers","url":"https://fred.stlouisfed.org/series/ICSA","title":"Initial Claims","units":"Number","units_short":"Number","frequency":"weekly","seasonal_adjustment":"SA","source_updated":"2026-12-10 07:34:33-06","fetched_at":"2026-12-11T11:38:57Z","columns":["date","value"],"observations":[
 ["1967-01-07",208000],
 ["1967-01-14",207000],
 ["1967-01-21",217000],
@@ -3124,5 +3124,6 @@
 ["2026-11-07",202000],
 ["2026-11-14",202000],
 ["2026-11-21",191000],
-["2026-11-28",181000]
+["2026-11-28",181000],
+["2026-12-05",193000.0]
 ]}

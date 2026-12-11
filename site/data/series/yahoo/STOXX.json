@@ -1,4 +1,4 @@
-{"key":"yahoo/STOXX","source":"Yahoo Finance","id":"^STOXX","label":"STOXX Europe 600","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/%5ESTOXX","title":"STXE 600 I","units":"EUR","units_short":"EUR","frequency":"daily","exchange":"Zurich","via":"yfinance","fetched_at":"2026-12-10T10:33:29Z","columns":["date","close","adj_close"],"observations":[
+{"key":"yahoo/STOXX","source":"Yahoo Finance","id":"^STOXX","label":"STOXX Europe 600","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/%5ESTOXX","title":"STXE 600 I","units":"EUR","units_short":"EUR","frequency":"daily","exchange":"Zurich","via":"yfinance","fetched_at":"2026-12-11T11:38:57Z","columns":["date","close","adj_close"],"observations":[
 ["2004-04-26",247.07,247.07],
 ["2004-04-27",246.92,246.92],
 ["2004-04-28",243.38,243.38],
@@ -5689,5 +5689,6 @@
 ["2026-12-04",656.6,656.6],
 ["2026-12-07",654.99,654.99],
 ["2026-12-08",653.23,653.23],
-["2026-12-09",656.02,656.02]
+["2026-12-09",656.02,656.02],
+["2026-12-10",647.81,647.81]
 ]}

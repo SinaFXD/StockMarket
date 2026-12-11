@@ -1,4 +1,4 @@
-{"key":"fred/WALCL","source":"FRED","id":"WALCL","label":"Fed balance sheet (total assets)","block":"money_markets","url":"https://fred.stlouisfed.org/series/WALCL","title":"Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level","units":"Millions of U.S. Dollars","units_short":"Mil. of U.S. $","frequency":"weekly","seasonal_adjustment":"NSA","source_updated":"2026-12-03 15:32:44-06","fetched_at":"2026-12-10T10:33:29Z","columns":["date","value"],"observations":[
+{"key":"fred/WALCL","source":"FRED","id":"WALCL","label":"Fed balance sheet (total assets)","block":"money_markets","url":"https://fred.stlouisfed.org/series/WALCL","title":"Assets: Total Assets: Total Assets (Less Eliminations from Consolidation): Wednesday Level","units":"Millions of U.S. Dollars","units_short":"Mil. of U.S. $","frequency":"weekly","seasonal_adjustment":"NSA","source_updated":"2026-12-10 15:33:06-06","fetched_at":"2026-12-11T11:38:57Z","columns":["date","value"],"observations":[
 ["2002-12-18",719542],
 ["2002-12-25",732059],
 ["2003-01-01",730994],
@@ -1249,5 +1249,6 @@
 ["2026-11-11",6758867],
 ["2026-11-18",6741452],
 ["2026-11-25",6732044],
-["2026-12-02",6737773]
+["2026-12-02",6737773],
+["2026-12-09",6743107]
 ]}
