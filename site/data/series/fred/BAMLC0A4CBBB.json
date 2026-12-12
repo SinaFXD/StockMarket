@@ -1,5 +1,4 @@
-{"key":"fred/BAMLC0A4CBBB","source":"FRED","id":"BAMLC0A4CBBB","label":"BBB corporate OAS","block":"money_markets","url":"https://fred.stlouisfed.org/series/BAMLC0A4CBBB","title":"ICE BofA BBB US Corporate Index Option-Adjusted Spread","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-10 11:19:42-06","fetched_at":"2026-12-11T11:38:57Z","columns":["date","value"],"observations":[
-["2023-12-11",1.38],
+{"key":"fred/BAMLC0A4CBBB","source":"FRED","id":"BAMLC0A4CBBB","label":"BBB corporate OAS","block":"money_markets","url":"https://fred.stlouisfed.org/series/BAMLC0A4CBBB","title":"ICE BofA BBB US Corporate Index Option-Adjusted Spread","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-11 08:08:49-06","fetched_at":"2026-12-12T11:54:15Z","columns":["date","value"],"observations":[
 ["2023-12-12",1.36],
 ["2023-12-13",1.35],
 ["2023-12-14",1.31],
@@ -784,5 +783,6 @@
 ["2026-12-04",1.18],
 ["2026-12-07",1.21],
 ["2026-12-08",1.2],
-["2026-12-09",1.2]
+["2026-12-09",1.2],
+["2026-12-10",1.21]
 ]}

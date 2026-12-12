@@ -1,4 +1,4 @@
-{"key":"fred/VIXCLS","source":"FRED","id":"VIXCLS","label":"VIX (FRED)","block":"money_markets","url":"https://fred.stlouisfed.org/series/VIXCLS","title":"CBOE Volatility Index: VIX","units":"Index","units_short":"Index","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-10 08:38:36-06","fetched_at":"2026-12-11T11:38:57Z","columns":["date","value"],"observations":[
+{"key":"fred/VIXCLS","source":"FRED","id":"VIXCLS","label":"VIX (FRED)","block":"money_markets","url":"https://fred.stlouisfed.org/series/VIXCLS","title":"CBOE Volatility Index: VIX","units":"Index","units_short":"Index","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-11 08:37:31-06","fetched_at":"2026-12-12T11:54:15Z","columns":["date","value"],"observations":[
 ["1990-01-02",17.24],
 ["1990-01-03",18.19],
 ["1990-01-04",19.22],
@@ -9333,5 +9333,6 @@
 ["2026-12-04",21.67],
 ["2026-12-07",23.26],
 ["2026-12-08",21.83],
-["2026-12-09",20.73]
+["2026-12-09",20.73],
+["2026-12-10",26.23]
 ]}
