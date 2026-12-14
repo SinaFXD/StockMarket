@@ -1,4 +1,4 @@
-{"key":"yahoo/BZ_F","source":"Yahoo Finance","id":"BZ=F","label":"Brent crude futures","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/BZ%3DF","title":"Brent Crude Oil Last Day Financial Futures","units":"USD","units_short":"USD","frequency":"daily","exchange":"NY Mercantile","via":"yfinance","fetched_at":"2026-12-13T09:42:54Z","columns":["date","close","adj_close"],"observations":[
+{"key":"yahoo/BZ_F","source":"Yahoo Finance","id":"BZ=F","label":"Brent crude futures","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/BZ%3DF","title":"Brent Crude Oil Last Day Financial Futures","units":"USD","units_short":"USD","frequency":"daily","exchange":"NY Mercantile","via":"yfinance","fetched_at":"2026-12-14T10:03:59Z","columns":["date","close","adj_close"],"observations":[
 ["2007-07-30",75.74,75.74],
 ["2007-07-31",77.05,77.05],
 ["2007-08-01",75.35,75.35],
@@ -4821,5 +4821,5 @@
 ["2026-12-08",90.75,90.75],
 ["2026-12-09",89.7,89.7],
 ["2026-12-10",90.18,90.18],
-["2026-12-11",83.04,83.04]
+["2026-12-11",84.77,84.77]
 ]}
