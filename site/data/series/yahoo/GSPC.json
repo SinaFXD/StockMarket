@@ -1,4 +1,4 @@
-{"key":"yahoo/GSPC","source":"Yahoo Finance","id":"^GSPC","label":"S&P 500","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/%5EGSPC","title":"S&P 500","units":"USD","units_short":"USD","frequency":"daily","exchange":"SNP","via":"yfinance","fetched_at":"2026-12-14T10:03:59Z","columns":["date","close","adj_close"],"observations":[
+{"key":"yahoo/GSPC","source":"Yahoo Finance","id":"^GSPC","label":"S&P 500","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/%5EGSPC","title":"S&P 500","units":"USD","units_short":"USD","frequency":"daily","exchange":"SNP","via":"yfinance","fetched_at":"2026-12-15T16:06:52Z","columns":["date","close","adj_close"],"observations":[
 ["1928-01-09",17.5,17.5],
 ["1928-01-10",17.37,17.37],
 ["1928-01-11",17.35,17.35],
@@ -24848,5 +24848,6 @@
 ["2026-12-08",7257.0801,7257.0801],
 ["2026-12-09",7258.0698,7258.0698],
 ["2026-12-10",7046.5698,7046.5698],
-["2026-12-11",7066.1699,7066.1699]
+["2026-12-11",7066.1699,7066.1699],
+["2026-12-14",6984.5801,6984.5801]
 ]}

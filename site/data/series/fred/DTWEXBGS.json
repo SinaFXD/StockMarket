@@ -1,4 +1,4 @@
-{"key":"fred/DTWEXBGS","source":"FRED","id":"DTWEXBGS","label":"US dollar, broad index","block":"prices_fx_equities","url":"https://fred.stlouisfed.org/series/DTWEXBGS","title":"Nominal Broad U.S. Dollar Index","units":"Index Jan 2006=100","units_short":"Index Jan 2006=100","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-07 15:16:47-06","fetched_at":"2026-12-14T10:03:59Z","columns":["date","value"],"observations":[
+{"key":"fred/DTWEXBGS","source":"FRED","id":"DTWEXBGS","label":"US dollar, broad index","block":"prices_fx_equities","url":"https://fred.stlouisfed.org/series/DTWEXBGS","title":"Nominal Broad U.S. Dollar Index","units":"Index Jan 2006=100","units_short":"Index Jan 2006=100","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-14 15:17:05-06","fetched_at":"2026-12-15T16:06:52Z","columns":["date","value"],"observations":[
 ["2006-01-02",101.4155],
 ["2006-01-03",100.7558],
 ["2006-01-04",100.2288],
@@ -5243,5 +5243,10 @@
 ["2026-12-01",124.3031],
 ["2026-12-02",124.4114],
 ["2026-12-03",124.6154],
-["2026-12-04",124.5892]
+["2026-12-04",124.5892],
+["2026-12-07",124.5827],
+["2026-12-08",124.7366],
+["2026-12-09",124.5577],
+["2026-12-10",125.2032],
+["2026-12-11",125.1602]
 ]}

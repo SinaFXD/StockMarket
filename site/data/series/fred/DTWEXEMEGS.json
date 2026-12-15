@@ -1,4 +1,4 @@
-{"key":"fred/DTWEXEMEGS","source":"FRED","id":"DTWEXEMEGS","label":"US dollar vs emerging markets","block":"prices_fx_equities","url":"https://fred.stlouisfed.org/series/DTWEXEMEGS","title":"Nominal Emerging Market Economies U.S. Dollar Index","units":"Index Jan 2006=100","units_short":"Index Jan 2006=100","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-07 15:16:40-06","fetched_at":"2026-12-14T10:03:59Z","columns":["date","value"],"observations":[
+{"key":"fred/DTWEXEMEGS","source":"FRED","id":"DTWEXEMEGS","label":"US dollar vs emerging markets","block":"prices_fx_equities","url":"https://fred.stlouisfed.org/series/DTWEXEMEGS","title":"Nominal Emerging Market Economies U.S. Dollar Index","units":"Index Jan 2006=100","units_short":"Index Jan 2006=100","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-14 15:17:02-06","fetched_at":"2026-12-15T16:06:52Z","columns":["date","value"],"observations":[
 ["2006-01-02",100.9386],
 ["2006-01-03",100.8318],
 ["2006-01-04",100.4582],
@@ -5243,5 +5243,10 @@
 ["2026-12-01",133.0974],
 ["2026-12-02",133.1271],
 ["2026-12-03",133.3789],
-["2026-12-04",133.6213]
+["2026-12-04",133.6213],
+["2026-12-07",133.6245],
+["2026-12-08",133.8879],
+["2026-12-09",133.4507],
+["2026-12-10",134.0043],
+["2026-12-11",133.8595]
 ]}
