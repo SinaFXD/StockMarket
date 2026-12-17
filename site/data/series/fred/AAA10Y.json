@@ -1,4 +1,4 @@
-{"key":"fred/AAA10Y","source":"FRED","id":"AAA10Y","label":"Moody's Aaa minus 10y (long history)","block":"money_markets","url":"https://fred.stlouisfed.org/series/AAA10Y","title":"Moody's Seasoned Aaa Corporate Bond Yield Relative to Yield on 10-Year Treasury Constant Maturity","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-15 16:02:30-06","fetched_at":"2026-12-16T09:55:13Z","columns":["date","value"],"observations":[
+{"key":"fred/AAA10Y","source":"FRED","id":"AAA10Y","label":"Moody's Aaa minus 10y (long history)","block":"money_markets","url":"https://fred.stlouisfed.org/series/AAA10Y","title":"Moody's Seasoned Aaa Corporate Bond Yield Relative to Yield on 10-Year Treasury Constant Maturity","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-16 16:04:33-06","fetched_at":"2026-12-17T02:36:50Z","columns":["date","value"],"observations":[
 ["1983-01-03",1.45],
 ["1983-01-04",1.42],
 ["1983-01-05",1.44],
@@ -10982,5 +10982,6 @@
 ["2026-12-09",1.11],
 ["2026-12-10",1.09],
 ["2026-12-11",1.12],
-["2026-12-14",1.12]
+["2026-12-14",1.12],
+["2026-12-15",1.15]
 ]}

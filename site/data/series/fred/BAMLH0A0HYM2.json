@@ -1,4 +1,4 @@
-{"key":"fred/BAMLH0A0HYM2","source":"FRED","id":"BAMLH0A0HYM2","label":"High-yield OAS","block":"money_markets","url":"https://fred.stlouisfed.org/series/BAMLH0A0HYM2","title":"ICE BofA US High Yield Index Option-Adjusted Spread","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-15 10:44:17-06","fetched_at":"2026-12-16T09:55:13Z","columns":["date","value"],"observations":[
+{"key":"fred/BAMLH0A0HYM2","source":"FRED","id":"BAMLH0A0HYM2","label":"High-yield OAS","block":"money_markets","url":"https://fred.stlouisfed.org/series/BAMLH0A0HYM2","title":"ICE BofA US High Yield Index Option-Adjusted Spread","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-16 09:27:49-06","fetched_at":"2026-12-17T02:36:50Z","columns":["date","value"],"observations":[
 ["2023-12-18",3.51],
 ["2023-12-19",3.46],
 ["2023-12-20",3.43],
@@ -782,5 +782,6 @@
 ["2026-12-09",3.65],
 ["2026-12-10",3.76],
 ["2026-12-11",3.8],
-["2026-12-14",3.85]
+["2026-12-14",3.85],
+["2026-12-15",3.91]
 ]}
