@@ -1,4 +1,4 @@
-{"key":"yahoo/HG_F","source":"Yahoo Finance","id":"HG=F","label":"COMEX copper futures","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/HG%3DF","title":"Copper Mar 27","units":"USD","units_short":"USD","frequency":"daily","exchange":"COMEX","via":"yfinance","fetched_at":"2026-12-17T02:36:50Z","columns":["date","close","adj_close"],"observations":[
+{"key":"yahoo/HG_F","source":"Yahoo Finance","id":"HG=F","label":"COMEX copper futures","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/HG%3DF","title":"Copper Mar 27","units":"USD","units_short":"USD","frequency":"daily","exchange":"COMEX","via":"yfinance","fetched_at":"2026-12-18T01:36:12Z","columns":["date","close","adj_close"],"observations":[
 ["2000-08-30",0.885,0.885],
 ["2000-08-31",0.885,0.885],
 ["2000-09-01",0.889,0.889],
@@ -6601,5 +6601,6 @@
 ["2026-12-10",5.475,5.475],
 ["2026-12-11",5.389,5.389],
 ["2026-12-14",5.235,5.235],
-["2026-12-15",5.2435,5.2435]
+["2026-12-15",5.2435,5.2435],
+["2026-12-16",5.2225,5.2225]
 ]}

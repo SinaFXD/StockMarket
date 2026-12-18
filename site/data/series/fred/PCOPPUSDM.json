@@ -1,4 +1,4 @@
-{"key":"fred/PCOPPUSDM","source":"FRED","id":"PCOPPUSDM","label":"Copper, global price (IMF)","block":"prices_fx_equities","url":"https://fred.stlouisfed.org/series/PCOPPUSDM","title":"Global price of Copper","units":"U.S. Dollars per Metric Ton","units_short":"U.S. $ per Metric Ton","frequency":"monthly","seasonal_adjustment":"NSA","source_updated":"2026-12-01 10:58:46-06","fetched_at":"2026-12-17T02:36:50Z","columns":["date","value"],"observations":[
+{"key":"fred/PCOPPUSDM","source":"FRED","id":"PCOPPUSDM","label":"Copper, global price (IMF)","block":"prices_fx_equities","url":"https://fred.stlouisfed.org/series/PCOPPUSDM","title":"Global price of Copper","units":"U.S. Dollars per Metric Ton","units_short":"U.S. $ per Metric Ton","frequency":"monthly","seasonal_adjustment":"NSA","source_updated":"2026-12-17 15:04:44-06","fetched_at":"2026-12-18T01:36:12Z","columns":["date","value"],"observations":[
 ["1992-01-01",2150.57962901611],
 ["1992-02-01",2208.89225860596],
 ["1992-03-01",2231.78550956421],
@@ -416,5 +416,6 @@
 ["2026-07-01",13542.82086956522],
 ["2026-08-01",14331.26476190476],
 ["2026-09-01",14473.05590909091],
-["2026-10-01",14507.9736363636]
+["2026-10-01",14507.9736363636],
+["2026-11-01",13108.5580952381]
 ]}
