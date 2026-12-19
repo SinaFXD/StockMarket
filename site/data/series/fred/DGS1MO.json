@@ -1,4 +1,4 @@
-{"key":"fred/DGS1MO","source":"FRED","id":"DGS1MO","label":"US 1m Treasury yield","block":"money_markets","url":"https://fred.stlouisfed.org/series/DGS1MO","title":"Market Yield on U.S. Treasury Securities at 1-Month Constant Maturity, Quoted on an Investment Basis","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-17 15:16:47-06","fetched_at":"2026-12-18T01:36:12Z","columns":["date","value"],"observations":[
+{"key":"fred/DGS1MO","source":"FRED","id":"DGS1MO","label":"US 1m Treasury yield","block":"money_markets","url":"https://fred.stlouisfed.org/series/DGS1MO","title":"Market Yield on U.S. Treasury Securities at 1-Month Constant Maturity, Quoted on an Investment Basis","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-18 15:16:33-06","fetched_at":"2026-12-19T01:27:27Z","columns":["date","value"],"observations":[
 ["2001-07-31",3.67],
 ["2001-08-01",3.65],
 ["2001-08-02",3.65],
@@ -6344,5 +6344,6 @@
 ["2026-12-11",4.29],
 ["2026-12-14",4.29],
 ["2026-12-15",4.3],
-["2026-12-16",4.3]
+["2026-12-16",4.3],
+["2026-12-17",4.31]
 ]}
