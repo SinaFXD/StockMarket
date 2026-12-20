@@ -1,5 +1,4 @@
-{"key":"yahoo/GSPC","source":"Yahoo Finance","id":"^GSPC","label":"S&P 500","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/%5EGSPC","title":"S&P 500","units":"USD","units_short":"USD","frequency":"daily","exchange":"SNP","via":"yfinance","fetched_at":"2026-12-19T01:27:27Z","columns":["date","close","adj_close"],"observations":[
-["1928-01-13",17.58,17.58],
+{"key":"yahoo/GSPC","source":"Yahoo Finance","id":"^GSPC","label":"S&P 500","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/%5EGSPC","title":"S&P 500","units":"USD","units_short":"USD","frequency":"daily","exchange":"SNP","via":"yfinance","fetched_at":"2026-12-20T01:13:40Z","columns":["date","close","adj_close"],"observations":[
 ["1928-01-16",17.29,17.29],
 ["1928-01-17",17.3,17.3],
 ["1928-01-18",17.26,17.26],
