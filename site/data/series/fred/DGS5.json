@@ -1,4 +1,4 @@
-{"key":"fred/DGS5","source":"FRED","id":"DGS5","label":"US 5y Treasury yield","block":"money_markets","url":"https://fred.stlouisfed.org/series/DGS5","title":"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-18 15:16:37-06","fetched_at":"2026-12-21T01:24:31Z","columns":["date","value"],"observations":[
+{"key":"fred/DGS5","source":"FRED","id":"DGS5","label":"US 5y Treasury yield","block":"money_markets","url":"https://fred.stlouisfed.org/series/DGS5","title":"Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity, Quoted on an Investment Basis","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-21 15:17:09-06","fetched_at":"2026-12-22T03:24:04Z","columns":["date","value"],"observations":[
 ["1962-01-02",3.88],
 ["1962-01-03",3.87],
 ["1962-01-04",3.86],
@@ -16223,5 +16223,6 @@
 ["2026-12-14",4.7],
 ["2026-12-15",4.66],
 ["2026-12-16",4.73],
-["2026-12-17",4.82]
+["2026-12-17",4.82],
+["2026-12-18",4.82]
 ]}

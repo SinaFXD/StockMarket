@@ -1,4 +1,4 @@
-{"key":"fred/DTWEXAFEGS","source":"FRED","id":"DTWEXAFEGS","label":"US dollar vs advanced economies","block":"prices_fx_equities","url":"https://fred.stlouisfed.org/series/DTWEXAFEGS","title":"Nominal Advanced Foreign Economies U.S. Dollar Index","units":"Index Jan 2006=100","units_short":"Index Jan 2006=100","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-14 15:16:59-06","fetched_at":"2026-12-21T01:24:31Z","columns":["date","value"],"observations":[
+{"key":"fred/DTWEXAFEGS","source":"FRED","id":"DTWEXAFEGS","label":"US dollar vs advanced economies","block":"prices_fx_equities","url":"https://fred.stlouisfed.org/series/DTWEXAFEGS","title":"Nominal Advanced Foreign Economies U.S. Dollar Index","units":"Index Jan 2006=100","units_short":"Index Jan 2006=100","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-21 15:17:15-06","fetched_at":"2026-12-22T03:24:04Z","columns":["date","value"],"observations":[
 ["2006-01-02",101.7857],
 ["2006-01-03",100.6967],
 ["2006-01-04",100.0512],
@@ -5248,5 +5248,10 @@
 ["2026-12-08",117.509],
 ["2026-12-09",117.5629],
 ["2026-12-10",118.2974],
-["2026-12-11",118.3467]
+["2026-12-11",118.3467],
+["2026-12-14",118.9088],
+["2026-12-15",118.8103],
+["2026-12-16",119.5792],
+["2026-12-17",119.1817],
+["2026-12-18",119.1666]
 ]}
