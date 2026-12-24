@@ -1,4 +1,4 @@
-{"key":"fred/PERMIT","source":"FRED","id":"PERMIT","label":"Building permits (total)","block":"surveys","url":"https://fred.stlouisfed.org/series/PERMIT","title":"New Privately-Owned Housing Units Authorized in Permit-Issuing Places: Total Units","units":"Thousands of Units","units_short":"Thous. of Units","frequency":"monthly","seasonal_adjustment":"SAAR","source_updated":"2026-12-17 07:33:32-06","fetched_at":"2026-12-23T02:39:58Z","columns":["date","value"],"observations":[
+{"key":"fred/PERMIT","source":"FRED","id":"PERMIT","label":"Building permits (total)","block":"surveys","url":"https://fred.stlouisfed.org/series/PERMIT","title":"New Privately-Owned Housing Units Authorized in Permit-Issuing Places: Total Units","units":"Thousands of Units","units_short":"Thous. of Units","frequency":"monthly","seasonal_adjustment":"SAAR","source_updated":"2026-12-23 09:03:32-06","fetched_at":"2026-12-24T02:50:22Z","columns":["date","value"],"observations":[
 ["1960-01-01",1092],
 ["1960-02-01",1088],
 ["1960-03-01",955],
@@ -801,5 +801,5 @@
 ["2026-08-01",1403],
 ["2026-09-01",1398],
 ["2026-10-01",1297],
-["2026-11-01",1191]
+["2026-11-01",1214]
 ]}

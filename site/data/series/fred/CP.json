@@ -1,4 +1,4 @@
-{"key":"fred/CP","source":"FRED","id":"CP","label":"Corporate profits after tax","block":"confirmers","url":"https://fred.stlouisfed.org/series/CP","title":"Corporate Profits After Tax (without IVA and CCAdj)","units":"Billions of Dollars","units_short":"Bil. of $","frequency":"quarterly","seasonal_adjustment":"SAAR","source_updated":"2026-11-25 07:56:56-06","fetched_at":"2026-12-23T02:39:58Z","columns":["date","value"],"observations":[
+{"key":"fred/CP","source":"FRED","id":"CP","label":"Corporate profits after tax","block":"confirmers","url":"https://fred.stlouisfed.org/series/CP","title":"Corporate Profits After Tax (without IVA and CCAdj)","units":"Billions of Dollars","units_short":"Bil. of $","frequency":"quarterly","seasonal_adjustment":"SAAR","source_updated":"2026-12-23 07:56:56-06","fetched_at":"2026-12-24T02:50:22Z","columns":["date","value"],"observations":[
 ["1947-01-01",21.97],
 ["1947-04-01",20.788],
 ["1947-07-01",20.564],
@@ -317,5 +317,5 @@
 ["2025-10-01",3783.725],
 ["2026-01-01",3948.352],
 ["2026-04-01",4279.937],
-["2026-07-01",4419.035]
+["2026-07-01",4424.05]
 ]}

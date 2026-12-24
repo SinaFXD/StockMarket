@@ -1,4 +1,4 @@
-{"key":"fred/DGORDER","source":"FRED","id":"DGORDER","label":"Durable goods orders","block":"confirmers","url":"https://fred.stlouisfed.org/series/DGORDER","title":"Manufacturers' New Orders: Durable Goods","units":"Millions of Dollars","units_short":"Mil. of $","frequency":"monthly","seasonal_adjustment":"SA","source_updated":"2026-12-03 09:36:43-06","fetched_at":"2026-12-23T02:39:58Z","columns":["date","value"],"observations":[
+{"key":"fred/DGORDER","source":"FRED","id":"DGORDER","label":"Durable goods orders","block":"confirmers","url":"https://fred.stlouisfed.org/series/DGORDER","title":"Manufacturers' New Orders: Durable Goods","units":"Millions of Dollars","units_short":"Mil. of $","frequency":"monthly","seasonal_adjustment":"SA","source_updated":"2026-12-23 07:34:15-06","fetched_at":"2026-12-24T02:50:22Z","columns":["date","value"],"observations":[
 ["1992-02-01",114535],
 ["1992-03-01",120025],
 ["1992-04-01",124470],
@@ -415,5 +415,6 @@
 ["2026-07-01",338700],
 ["2026-08-01",339185],
 ["2026-09-01",346022],
-["2026-10-01",346848]
+["2026-10-01",346253],
+["2026-11-01",340567]
 ]}
