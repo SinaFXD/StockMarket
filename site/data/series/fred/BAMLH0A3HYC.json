@@ -1,4 +1,4 @@
-{"key":"fred/BAMLH0A3HYC","source":"FRED","id":"BAMLH0A3HYC","label":"CCC & lower high-yield OAS","block":"money_markets","url":"https://fred.stlouisfed.org/series/BAMLH0A3HYC","title":"ICE BofA CCC & Lower US High Yield Index Option-Adjusted Spread","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-23 09:51:52-06","fetched_at":"2026-12-24T02:50:22Z","columns":["date","value"],"observations":[
+{"key":"fred/BAMLH0A3HYC","source":"FRED","id":"BAMLH0A3HYC","label":"CCC & lower high-yield OAS","block":"money_markets","url":"https://fred.stlouisfed.org/series/BAMLH0A3HYC","title":"ICE BofA CCC & Lower US High Yield Index Option-Adjusted Spread","units":"Percent","units_short":"%","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-24 11:17:58-06","fetched_at":"2026-12-25T02:40:45Z","columns":["date","value"],"observations":[
 ["2023-12-26",8.66],
 ["2023-12-27",8.62],
 ["2023-12-28",8.57],
@@ -783,5 +783,6 @@
 ["2026-12-17",13.54],
 ["2026-12-18",13.49],
 ["2026-12-21",13.42],
-["2026-12-22",13.41]
+["2026-12-22",13.41],
+["2026-12-23",13.32]
 ]}

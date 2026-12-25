@@ -1,4 +1,4 @@
-{"key":"yahoo/CL_F","source":"Yahoo Finance","id":"CL=F","label":"WTI crude futures","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/CL%3DF","title":"Crude Oil Feb 27","units":"USD","units_short":"USD","frequency":"daily","exchange":"NY Mercantile","via":"yfinance","fetched_at":"2026-12-24T02:50:22Z","columns":["date","close","adj_close"],"observations":[
+{"key":"yahoo/CL_F","source":"Yahoo Finance","id":"CL=F","label":"WTI crude futures","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/CL%3DF","title":"Crude Oil Feb 27","units":"USD","units_short":"USD","frequency":"daily","exchange":"NY Mercantile","via":"yfinance","fetched_at":"2026-12-25T02:40:45Z","columns":["date","close","adj_close"],"observations":[
 ["2000-08-23",32.05,32.05],
 ["2000-08-24",31.63,31.63],
 ["2000-08-25",32.05,32.05],
@@ -6609,5 +6609,7 @@
 ["2026-12-17",81.51,81.51],
 ["2026-12-18",81.25,81.25],
 ["2026-12-21",81.94,81.94],
-["2026-12-22",84.34,84.34]
+["2026-12-22",84.34,84.34],
+["2026-12-23",81.29,81.29],
+["2026-12-24",80.93,80.93]
 ]}
