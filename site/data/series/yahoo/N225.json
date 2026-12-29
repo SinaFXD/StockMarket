@@ -1,4 +1,4 @@
-{"key":"yahoo/N225","source":"Yahoo Finance","id":"^N225","label":"Nikkei 225","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/%5EN225","title":"Nikkei 225","units":"JPY","units_short":"JPY","frequency":"daily","exchange":"Osaka","via":"yfinance","fetched_at":"2026-12-28T02:15:22Z","columns":["date","close","adj_close"],"observations":[
+{"key":"yahoo/N225","source":"Yahoo Finance","id":"^N225","label":"Nikkei 225","block":"prices_fx_equities","url":"https://finance.yahoo.com/quote/%5EN225","title":"Nikkei 225","units":"JPY","units_short":"JPY","frequency":"daily","exchange":"Osaka","via":"yfinance","fetched_at":"2026-12-29T04:17:33Z","columns":["date","close","adj_close"],"observations":[
 ["1965-01-05",1257.72,1257.72],
 ["1965-01-06",1263.99,1263.99],
 ["1965-01-07",1274.27,1274.27],
@@ -15233,5 +15233,6 @@
 ["2026-12-22",61013.6016,61013.6016],
 ["2026-12-23",60196.6289,60196.6289],
 ["2026-12-24",60615.3906,60615.3906],
-["2026-12-25",60245.0391,60245.0391]
+["2026-12-25",60245.0391,60245.0391],
+["2026-12-28",59947.2695,59947.2695]
 ]}
