@@ -1,4 +1,4 @@
-{"key":"fred/DCOILWTICO","source":"FRED","id":"DCOILWTICO","label":"WTI crude oil (EIA)","block":"prices_fx_equities","url":"https://fred.stlouisfed.org/series/DCOILWTICO","title":"Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma","units":"Dollars per Barrel","units_short":"$ per Barrel","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-23 12:18:28-06","fetched_at":"2026-12-30T02:51:55Z","columns":["date","value"],"observations":[
+{"key":"fred/DCOILWTICO","source":"FRED","id":"DCOILWTICO","label":"WTI crude oil (EIA)","block":"prices_fx_equities","url":"https://fred.stlouisfed.org/series/DCOILWTICO","title":"Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma","units":"Dollars per Barrel","units_short":"$ per Barrel","frequency":"daily","seasonal_adjustment":"NSA","source_updated":"2026-12-30 12:18:30-06","fetched_at":"2026-12-31T02:52:09Z","columns":["date","value"],"observations":[
 ["1986-01-02",25.56],
 ["1986-01-03",26.0],
 ["1986-01-06",26.53],
@@ -9569,5 +9569,9 @@
 ["2026-12-17",83.67],
 ["2026-12-18",83.67],
 ["2026-12-21",84.47],
-["2026-12-22",86.64]
+["2026-12-22",86.64],
+["2026-12-23",84.02],
+["2026-12-24",83.18],
+["2026-12-28",82.42],
+["2026-12-29",80.9]
 ]}
